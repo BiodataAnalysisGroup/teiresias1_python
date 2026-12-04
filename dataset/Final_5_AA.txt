@@ -1,0 +1,551 @@
+sequence.seq id	sequence.functionality	sequence.V-GENE and allele	sequence.V-REGION.score	sequence.V-REGION.id %	sequence.V-REGION.id % (with ins/del events)	sequence.V-REGION.id nt	sequence.V-REGION.id nt (with ins/del events)	sequence.J-GENE and allele	sequence.J-REGION.score	sequence.J-REGION.id %	sequence.J-REGION.id nt	sequence.D-GENE and allele	sequence.D-REGION.reading frame	sequence.CDR1-IMGT.len	sequence.CDR2-IMGT.len	sequence.CDR3-IMGT.len	sequence.CDR-IMGT.lens	sequence.FR-IMGT.lens	sequence.JUNCTION.aa seq	sequence.JUNCTION.frame	sequence.orientation	sequence.functionality comment	sequence.V-REGION.potential ins/del	sequence.V-REGION.insertions	sequence.V-REGION.deletions	J-GENE and allele comment
+FR-01-2459-H1	productive	IGHV3-7*03 F		94.1				IGHJ4*02 F				IGHD7-27*01 F	2	8	8	5			CAEQGAW	in-frame	+					
+UK-03-0325-H1	productive	IGHV3-7*01 F		96.18				IGHJ4*02 F				IGHD1-1*01 F	2	8	8	5			CAEQGLW	in-frame	+					
+DE-03-5238-H1	productive	IGHV3-7*02 F		88.84				IGHJ4*02 F				IGHD1-26*01 F	2	8	8	5			CAEQGYW	in-frame	+					
+DK-01-1387-H1	productive	IGHV3-7*01 F		92.36				IGHJ4*02 F				IGHD2-21*01 F	3	8	8	5			CAESAAW	in-frame	+					
+BE-03-0008-H1	productive	IGHV3-7*02 F		94.06				IGHJ5*02 F						8	8	5			CAESGHW	in-frame	+					
+NL-01-0435-H1	productive	IGHV3-7*01 F		90.58				IGHJ4*02 F				IGHD3-10*01 F	1	8	8	5			CAESGHW	in-frame	+					
+DE-03-12657-H1	productive	IGHV3-7*01 F		96.18				IGHJ4*02 F				IGHD4-17*01 F	2	8	8	5			CAESGNW	in-frame	+					
+UK-03-0600-H1	productive	IGHV3-7*01 F		91.67				IGHJ4*02 F				IGHD3-10*01 F	1	8	8	5			CAESGNW	in-frame	+					
+CA-02-0167-H1	productive	IGHV3-7*03 F		88.89				IGHJ4*02 F				IGHD1-14*01 ORF	3	8	8	5			CAFNQYW	in-frame	+					
+BE-01-0220-H4	productive	IGHV2-5*01 F		98.63				IGHJ4*02 F				IGHD7-27*01 F	2	10	7	5			CAHEGKW	in-frame	+					
+CA-02-0119-H1	productive	IGHV3-7*01 F		95.14				IGHJ4*02 F				IGHD6-25*01 F	2	8	8	5			CAITACW	in-frame	+					
+SE-01-1239-H1	productive	IGHV3-7*02 F		95.96				IGHJ4*02 F				IGHD5-24*01 ORF	1	8	8	5			CAKDTRW	in-frame	+					
+US-05-2613-H1	productive	IGHV3-7*01 F		93.06				IGHJ4*02 F				IGHD5-18*01 F	2	8	8	5			CAKECFW	in-frame	+					
+IT-12-1310-H1	productive	IGHV4-34*02 F		92.63				IGHJ4*02 F				IGHD7-27*01 F	3	8	7	5			CAKGGYW	in-frame	+					
+FR-01-2580-H1	productive	IGHV3-23*01 F		90.97				IGHJ5*02 F						8	8	5			CAKIDPW	in-frame	+					
+BE-01-0017-H1	productive	IGHV3-7*03 F		94.1				IGHJ4*02 F				IGHD1-14*01 ORF	2	8	8	5			CAKSKTW	in-frame	+					
+CA-02-0800-H1	productive	IGHV3-7*03 F		94.1				IGHJ4*02 F				IGHD7-27*01 F	2	8	8	5			CARAGNW	in-frame	+					
+CA-01-1751-H1	productive	IGHV3-7*02 F		92.71				IGHJ1*01 F				IGHD5-24*01 ORF	3	8	8	5			CARAHNW	in-frame	+					
+CA-01-0063-H1	productive	IGHV3-7*01 F		94.79				IGHJ4*02 F						8	8	5			CARAYNW	in-frame	+					
+ES-03-0093-H1	productive	IGHV3-7*01 F		94.44				IGHJ6*02 F						8	8	5			CARAYVW	in-frame	+					
+PL-02-0110-H1	productive	IGHV3-7*01 F		92.71				IGHJ1*01 F				IGHD6-25*01 F	2	8	8	5			CARDAEW	in-frame	+					
+US-05-2274-H1	productive	IGHV3-7*01 F		92.71				IGHJ3*02 F						8	8	5			CARDAIW	in-frame	+					
+DE-03-15333-H1	productive	IGHV3-7*01 F		94.44				IGHJ5*02 F						8	8	5			CARDAVW	in-frame	+					
+US-01-1067-H1	productive	IGHV3-7*01 F		95.04				IGHJ4*02 F						8	8	5			CARDAYW	in-frame	+					
+US-05-3067-H1	productive	IGHV5-51*01 F		89.58				IGHJ4*02 F				IGHD2-21*01 F	2	8	8	5			CARDCQW	in-frame	+					
+DE-03-5567-H1	productive	IGHV3-7*01 F		96.53				IGHJ6*02 F						8	8	5			CARDHVW	in-frame	+					
+DE-02-1411-H1	productive	IGHV3-7*01 F		90.82				IGHJ4*01 F						6	8	5			CARDKDW	in-frame	+					
+DE-02-2741-H1	productive	IGHV3-7*01 F		90.82				IGHJ4*01 F						6	8	5			CARDKDW	in-frame	+					
+DE-01-0476-H1	productive	IGHV3-30*04 F		96				IGHJ4*02 F						8	8	5			CARDLDW	in-frame	+					
+DE-02-3261-H1	productive	IGHV3-30*04 F		98.96				IGHJ4*02 F						8	8	5			CARDLDW	in-frame	+					
+CA-01-1498-H2	productive	IGHV3-7*01 F		100				IGHJ1*01 F						8	8	5			CARDQDW	in-frame	+					
+FR-01-1168-H1	productive	IGHV3-7*03 F		92.71				IGHJ1*01 F				IGHD1-14*01 ORF	3	8	8	5			CARDRSW	in-frame	+					
+DE-03-5487-H1	productive	IGHV3-7*03 F		89.24				IGHJ1*01 F				IGHD1-7*01 F	1	8	8	5			CARDRTW	in-frame	+					
+DE-03-9433-H2	productive	IGHV3-7*02 F		95.49				IGHJ5*02 F				IGHD5-12*01 F	1	8	8	5			CARDSRW	in-frame	+					
+IT-12-0246-H1	productive	IGHV3-7*01 F		94.44				IGHJ1*01 F						8	8	5			CARDSRW	in-frame	+					
+DE-03-2448-H1	productive	IGHV3-7*01 F		94.38				IGHJ3*02 F				IGHD4-17*01 F	3	8	8	5			CARDVRW	in-frame	+					
+DE-03-2652-H1	productive	IGHV3-7*01 F		91.97				IGHJ4*02 F						8	8	5			CARDVYW	in-frame	+					
+DE-03-10524-H1	productive	IGHV3-7*01 F		91.67				IGHJ6*02 F						8	8	5			CARGALW	in-frame	+					
+DK-01-1237-H1	productive	IGHV3-7*03 F		90.28				IGHJ5*02 F				IGHD4-23*01 ORF	2	8	8	5			CARGGRW	in-frame	+					
+IT-08-0846-H1	productive	IGHV3-7*02 F		92.36				IGHJ5*01 F						8	8	5			CARGPSW	in-frame	+					
+US-05-2188-H1	productive	IGHV3-7*03 F		91.32				IGHJ4*02 F				IGHD6-6*01 F	2	8	8	5			CARGPWW	in-frame	+					
+CA-01-0709-H1	productive	IGHV3-7*01 F		94.44				IGHJ4*02 F						8	8	5			CARGPYW	in-frame	+					
+CA-01-1604-H1	productive	IGHV3-7*01 F		94.44				IGHJ4*02 F						8	8	5			CARGPYW	in-frame	+					
+IT-02-0930-H1	productive	IGHV3-7*01 F		95.83				IGHJ1*01 F				IGHD2-2*02 F	2	8	8	5			CARGYKW	in-frame	+					
+DE-03-4348-H1	productive	IGHV3-53*01 F		88.18				IGHJ4*02 F				IGHD6-6*01 F	2	8	7	5			CARLDYW	in-frame	+					
+ES-01-0564-H1	productive	IGHV1-8*01 F		93.06				IGHJ6*01 F				IGHD1-1*01 F	2	8	8	5			CARMDSW	in-frame	+					
+PL-02-0115-H1	productive	IGHV3-48*03 F		95.49				IGHJ4*02 F						8	8	5			CARREYW	in-frame	+					
+ES-03-0071-H1	productive	IGHV3-53*02 F		93.68				IGHJ6*02 F						8	7	5			CARSGVW	in-frame	+					
+ES-01-0216-H1	productive	IGHV2-70*01 F		99.66				IGHJ3*02 F						10	7	5			CARSSSW	in-frame	+					
+DE-03-12611-H1	productive	IGHV4-34*01 F		96.14				IGHJ5*02 F						8	7	5			CARVRVW	in-frame	+					
+DE-03-13985-H1	productive	IGHV3-7*01 F		94.79				IGHJ4*02 F				IGHD2-21*01 F	3	8	8	5			CASPFEW	in-frame	+					
+GR-02-0488-H1	productive	IGHV5-51*01 F		86.11				IGHJ5*02 F				IGHD6-6*01 F	1	8	8	5			CASPPRW	in-frame	+					
+DE-03-7323-H2	productive	IGHV5-51*01 F		96.18				IGHJ1*01 F				IGHD5-18*01 F	1	8	8	5			CATAMGW	in-frame	+					
+IT-12-2787-H1	productive	IGHV3-33*01 F		95.14				IGHJ4*02 F				IGHD4-11*01 ORF	2	8	8	5			CATFSYW	in-frame	+					
+ES-02-0777-H1	productive	IGHV3-53*02 F		94.04				IGHJ4*02 F				IGHD7-27*01 F	2	8	7	5			CATRGYW	in-frame	+					
+DE-03-10402-H1	productive	IGHV3-7*03 F		92.36				IGHJ4*02 F				IGHD5-18*01 F	1	8	8	5			CERGVDW	in-frame	+					
+ES-02-1785-H1	productive	IGHV3-48*01 F		91.25				IGHJ4*02 F				IGHD4-17*01 F	2	8	8	5			CGGREKW	in-frame	+					
+GR-02-0516-H1	productive	IGHV3-7*01 F		91.67				IGHJ4*02 F				IGHD4-23*01 ORF	1	8	8	5			CGRGDYW	in-frame	+					
+ES-02-0677-H1	productive	IGHV3-23*01 F		90.28				IGHJ5*02 F				IGHD6-13*01 F	3	8	8	5			CGRPLAW	in-frame	+					
+NL-01-0027-H1	productive	IGHV3-53*01 F		87.73				IGHJ3*02 F				IGHD5-24*01 ORF	2	8	7	5			CSCPQMW	in-frame	+					
+SI-01-0190-H1	productive	IGHV3-15*07 F		94.22				IGHJ4*02 F						8	10	5			CSTIGYW	in-frame	+					
+IL-02-0074-H1	productive	IGHV3-49*04 F		97.28				IGHJ4*02 F				IGHD3-16*01 F	3	8	10	5			CSVMGYW	in-frame	+					
+IT-07-0225-H1	productive	IGHV3-15*01 F		93.54				IGHJ6*04 F						8	10	5			CTKGDVW	in-frame	+					
+PT-01-0077-H1	productive	IGHV3-7*01 F		91.67				IGHJ4*02 F				IGHD1-1*01 F	1	8	8	5			CTRDETW	in-frame	+					
+GR-03-0829-H1	productive	IGHV3-7*01 F		96.53				IGHJ4*02 F						8	8	5			CTRDQSW	in-frame	+					
+DE-03-1316-H1	productive	IGHV3-53*01 F		92.65				IGHJ4*02 F						8	7	5			CTRNDYW	in-frame	+					
+TW-01-0174-H1	productive	IGHV3-15*01 F		90.44				IGHJ4*02 F				IGHD6-25*01 F	1	8	10	5			CTSRGYW	in-frame	+					
+DE-03-8222-H1	productive	IGHV3-15*01 F		92.52				IGHJ1*01 F				IGHD7-27*01 F	1	8	10	5			CTTDGEW	in-frame	+					
+FR-01-0260-H1	productive	IGHV3-30*03 F		87.44				IGHJ4*02 F						8	8	5			CTTFDYW	in-frame	+					
+US-05-1359-H1	productive	IGHV3-15*01 F		92.34				IGHJ3*02 F				IGHD1-1*01 F	1	8	10	5			CTTPTIW	in-frame	+					
+IT-08-0981-H1	productive	IGHV3-15*01 F		93.54				IGHJ5*02 F				IGHD6-19*01 F	2	8	10	5			CTTRAGW	in-frame	+					
+DK-01-0833-H1	productive	IGHV3-7*01 F		90.62				IGHJ3*02 F				IGHD2-21*01 F	3	8	8	5			CVESAIW	in-frame	+					
+US-05-2831-H1	productive	IGHV3-7*02 F		92.71				IGHJ5*02 F				IGHD2-2*01 F	3	8	8	5			CVPGATW	in-frame	+					
+DE-02-2708-H1	productive	IGHV3-48*02 F		92.01				IGHJ3*02 F						8	8	5			CVRDYNW	in-frame	+					
+IT-02-0177-H1	productive	IGHV3-7*01 F		93.4				IGHJ5*02 F				IGHD6-25*01 F	1	8	8	5			CVRGGIW	in-frame	+					
+FR-01-2541-H1	productive	IGHV3-7*03 F		94.79				IGHJ1*01 F				IGHD4-11*01 ORF	2	8	8	5			CVRGSNW	in-frame	+					
+115-10-1TD01_918		IGHV3-30*01 F		96.88				IGHJ4*02 F								5			CVRDPFW	in-frame	+					
+1315-01-04TD_38		IGHV3-48*03 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CAREGYW	in-frame	+					
+1315-01-04TD_202		IGHV3-23*01 F		94.79				IGHJ3*02 F								5			CAKNDMW	in-frame	+					
+1508-01-01TD_95		IGHV3-33*01 F		91.67				IGHJ4*02 F				IGHD6-19*01 F	1			5			CAIDGIW	in-frame	+					
+1553-01-01TD_553		IGHV1-2*02 F		94.1				IGHJ6*02 F				IGHD1-1*01 F	1			5			CANEGIW	in-frame	+					
+1556-01-03TD_11		IGHV3-15*01 F		96.26				IGHJ4*02 F				IGHD3-16*01 F	2			5			CSYGDYW	in-frame	+					
+1556-01-03TD_127		IGHV3-23*01 F		87.15				IGHJ6*02 F				IGHD4-23*01 ORF	1			5			CRSWHVW	in-frame	+					
+1561-01-04TD_4600		IGHV3-15*01 F		94.9				IGHJ3*01 F								5			CTTGDFW	in-frame	+					
+159-08-01TD_489		IGHV7-4-1*02 F		100				IGHJ4*02 F								5			CALNDYW	in-frame	+					
+159-08-01TD_3094		IGHV3-7*01 F		93.4				IGHJ4*02 F				IGHD7-27*01 F	2			5			CAREGIW	in-frame	+					
+1599-01-01TD_1096		IGHV3-15*02 F		95.92				IGHJ1*01 F				IGHD2-2*02 F	2			5			CSTGNNW	in-frame	+					
+1703-01-01TD_415		IGHV3-74*01 F		92.01				IGHJ4*02 F				IGHD6-6*01 F	1			5			CAVSDHW	in-frame	+					
+1718-01-01TD_463		IGHV4-39*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CARLGSW	in-frame	+					
+1725-01-03TD_765		IGHV3-30-3*01 F		97.92				IGHJ4*02 F				IGHD1-14*01 ORF	2			5			CAESGFW	in-frame	+					
+1741-01-01TD_1131		IGHV3-23*01 F		95.83				IGHJ4*02 F				IGHD5-18*01 F	3			5			CRSGLYW	in-frame	+					
+1767-01-02TD_170		IGHV3-15*01 F		96.26				IGHJ5*01 F								5			CTTGTSW	in-frame	+					
+1826-01-03TD_386		IGHV1-2*02 F		97.57				IGHJ4*02 F								5			CTREDYW	in-frame	+					
+1826-01-03TD_608		IGHV3-74*01 F		96.53				IGHJ6*02 F				IGHD2-21*01 F	2			5			CTRTYFW	in-frame	+					
+1869-01-01TD_86		IGHV3-74*01 F		89.24				IGHJ5*02 F				IGHD7-27*01 F	2			5			CALGVAW	in-frame	+					
+1879-01-01TD_144		IGHV3-74*01 F		100				IGHJ4*02 F				IGHD2-2*02 F	2			5			CASYKNW	in-frame	+					
+1954-01-01TD_363		IGHV3-48*03 F		100				IGHJ1*01 F				IGHD6-25*01 F	3			5			CARQWLW	in-frame	+					
+1954-01-01TD_395		IGHV2-5*02 F		100				IGHJ4*02 F								5			CAHSGYW	in-frame	+					
+1954-01-01TD_433		IGHV3-7*01 F		97.57				IGHJ1*01 F				IGHD6-6*01 F	1			5			CARSPYW	in-frame	+					
+1954-01-01TD_503		IGHV3-23*04 F		94.79				IGHJ4*02 F								5			CAKLGHW	in-frame	+					
+1954-01-01TD_1474		IGHV3-23*01 F		92.71				IGHJ1*01 F				IGHD2-2*01 F	2			5			CVNAYVW	in-frame	+					
+1961-01-01TD_71		IGHV3-7*01 F		97.57				IGHJ3*02 F								5			CARFDIW	in-frame	+					
+3013-01-01TD_1996		IGHV3-15*07 F		99.32				IGHJ5*02 F								5			CTTPSRW	in-frame	+					
+339-014TD_1		IGHV3-53*01 F		90.53				IGHJ4*02 F								5			CARANYW	in-frame	+					
+344-05-01TD01_181		IGHV3-30*04 F		90.62				IGHJ4*02 F								5			CVSFDFW	in-frame	+					
+4759-01-01TD_4383		IGHV3-53*01 F		97.54				IGHJ4*02 F								5			CASPDCW	in-frame	+					
+4767-01-01TD_112		IGHV3-7*01 F		94.79				IGHJ3*01 F								5			CAKDGFW	in-frame	+					
+4767-01-01TD_272		IGHV3-7*01 F		95.49				IGHJ3*01 F								5			CARDQSW	in-frame	+					
+4779-01-01TD_365		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD3-10*01 F	2			5			CTTDKNW	in-frame	+					
+4792-01-01TD_1		IGHV3-7*01 F		96.88				IGHJ4*02 F				IGHD4-17*01 F	2			5			CAESGHW	in-frame	+					
+4806-01-01TD_10		IGHV3-15*01 F		97.96				IGHJ6*04 F				IGHD7-27*01 F	3			5			CTRGGVW	in-frame	+					
+5395-01-01TD_411		IGHV3-23*01 F		100				IGHJ4*02 F				IGHD1-26*01 F	3			5			CAKTYYW	in-frame	+					
+5435-01-01TD_1467		IGHV3-15*05 F		88.78				IGHJ6*01 F				IGHD3-16*01 F	3			5			CSTGLTW	in-frame	+					
+570-01-6TD_799		IGHV3-73*02 F		91.16				IGHJ4*02 F				IGHD2-21*01 F	1			5			CLFFYSW	in-frame	+					
+773-01-04TD_2760		IGHV3-7*01 F		94.79				IGHJ4*02 F				IGHD7-27*01 F	1			5			CVGAGFW	in-frame	+					
+816-06-01TD_1252		IGHV4-39*01 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CATGFYW	in-frame	+					
+BCLL-19-PB_437		IGHV3-11*01 F		100				IGHJ4*02 F				IGHD5-12*01 F	2			5			CASGDYW	in-frame	+					
+BCLL-19-PB_699		IGHV3-7*01 F		97.22				IGHJ4*02 F				IGHD2-15*01 F	3			5			CATPDSW	in-frame	+					
+BCLL-19-PB_1345		IGHV3-15*01 F		100				IGHJ4*03 F				IGHD1-14*01 ORF	1			5			CTSRTFW	in-frame	+					
+BCLL-19-PB_1662		IGHV1-24*01 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CVAGDYW	in-frame	+					
+BCLL-31-PB_665		IGHV3-15*01 F		100				IGHJ6*02 F				IGHD4-17*01 F	3			5			CTTAVFW	in-frame	+					
+BCLL-32-PB_221		IGHV3-15*01 F		97.96				IGHJ5*02 F				IGHD6-25*01 F	2			5			CTASTRW	in-frame	+					
+BCLL-33-PB_156		IGHV1-8*01 F		100				IGHJ4*02 F				IGHD1-1*01 F	1			5			CARAGYW	in-frame	+					
+BCLL-33-PB_2055		IGHV1-2*02 F		100				IGHJ4*02 F								5			CARDAYW	in-frame	+					
+BCLL-33-PB_2812		IGHV3-9*01 F		100				IGHJ4*02 F								5			CANEDGW	in-frame	+					
+BLOOD-HC1_107		IGHV3-74*01 F		93.4				IGHJ4*02 F								5			CANSDYW	in-frame	+					
+BLOOD-HC10_298		IGHV3-33*01 F		100				IGHJ6*02 F				IGHD1-1*01 F	3			5			CARDDIW	in-frame	+					
+BLOOD-HC10_549		IGHV1-2*02 F		93.4				IGHJ5*01 F								5			CARVDSW	in-frame	+					
+BLOOD-HC10_1912		IGHV4-61*02 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CASRDYW	in-frame	+					
+BLOOD-HC100_15		IGHV3-73*02 F		97.96				IGHJ1*01 F				IGHD1-1*01 F	3			5			CTDNWGW	in-frame	+					
+BLOOD-HC100_495		IGHV3-23*01 F		91.32				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CASHVDW	in-frame	+					
+BLOOD-HC100_797		IGHV3-33*01 F		94.44				IGHJ4*02 F				IGHD3-16*02 F	1			5			CATLSYW	in-frame	+					
+BLOOD-HC101_214		IGHV3-30-3*01 F		99.65				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CRTLDYW	in-frame	+					
+BLOOD-HC101_1727		IGHV4-34*01 F		97.54				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CATRDHW	in-frame	+					
+BLOOD-HC102_8		IGHV3-30*02 F		100				IGHJ4*02 F								5			CAKDFYW	in-frame	+					
+BLOOD-HC102_740		IGHV3-33*01 F		100				IGHJ4*02 F								5			CAREGYW	in-frame	+					
+BLOOD-HC102_1527		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CKVRGYW	in-frame	+					
+BLOOD-HC102_2297		IGHV3-7*01 F		90.62				IGHJ4*02 F				IGHD3-16*02 F	1			5			CTTFNYW	in-frame	+					
+BLOOD-HC102_2471		IGHV4-61*01 F		100				IGHJ4*02 F				IGHD2-8*01 F	2			5			CATVEDW	in-frame	+					
+BLOOD-HC103_397		IGHV3-21*01 F		96.18				IGHJ4*02 F								5			CETPDSW	in-frame	+					
+BLOOD-HC104_79		IGHV3-7*01 F		95.83				IGHJ6*02 F								5			CAGRNVW	in-frame	+					
+BLOOD-HC104_185		IGHV4-31*03 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CAREGVW	in-frame	+					
+BLOOD-HC105_316		IGHV3-30*02 F		94.44				IGHJ4*02 F				IGHD6-6*01 F	3			5			CANLVYW	in-frame	+					
+BLOOD-HC106_433		IGHV3-73*01 F		99.66				IGHJ3*02 F								5			CTSYDIW	in-frame	+					
+BLOOD-HC107_515		IGHV3-64D*06 F		85.76				IGHJ5*02 F				IGHD5-18*01 F	3			5			CTNEGAW	in-frame	+					
+BLOOD-HC108_354		IGHV3-21*01 F		100				IGHJ4*02 F				IGHD3-10*01 F	3			5			CARDKSW	in-frame	+					
+BLOOD-HC108_625		IGHV3-23*01 F		95.14				IGHJ4*02 F								5			CAKDPYW	in-frame	+					
+BLOOD-HC109_370		IGHV3-15*07 F		100				IGHJ1*01 F								5			CTTDPEW	in-frame	+					
+BLOOD-HC109_598		IGHV3-21*01 F		95.14				IGHJ4*02 F				IGHD2-21*02 F	2			5			CADTSFW	in-frame	+					
+BLOOD-HC109_1077		IGHV3-11*01 F		100				IGHJ5*01 F								5			CARDDSW	in-frame	+					
+BLOOD-HC11_552		IGHV3-30*04 F		100				IGHJ4*02 F								5			CARQDYW	in-frame	+					
+BLOOD-HC11_1823		IGHV3-23*01 F		100				IGHJ1*01 F				IGHD6-25*01 F	1			5			CAKGRGW	in-frame	+					
+BLOOD-HC111_130		IGHV3-9*01 F		99.65				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CLTLGYW	in-frame	+					
+BLOOD-HC111_405		IGHV3-30*18 F		100				IGHJ4*02 F								5			CAKRDYW	in-frame	+					
+BLOOD-HC111_1331		IGHV1-58*01 F		100				IGHJ4*02 F								5			CAADLYW	in-frame	+					
+BLOOD-HC112_79		IGHV4-34*01 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CARAGYW	in-frame	+					
+BLOOD-HC112_335		IGHV3-7*03 F		96.18				IGHJ4*02 F				IGHD2-21*01 F	1			5			CAREFNW	in-frame	+					
+BLOOD-HC114_469		IGHV4-39*07 F		100				IGHJ4*02 F				IGHD1-1*01 F	3			5			CATWDYW	in-frame	+					
+BLOOD-HC13_25		IGHV3-30-3*01 F		96.18				IGHJ4*02 F								5			CATFDYW	in-frame	+					
+BLOOD-HC13_244		IGHV3-64*01 F		100				IGHJ4*02 F				IGHD4-17*01 F	3			5			CARGVNW	in-frame	+					
+BLOOD-HC13_477		IGHV3-15*01 F		92.52				IGHJ4*02 F				IGHD2-2*01 F	2			5			CTTSHYW	in-frame	+					
+BLOOD-HC13_544		IGHV3-73*02 F		100				IGHJ4*02 F				IGHD6-13*01 F	2			5			CTAAADW	in-frame	+					
+BLOOD-HC14_487		IGHV3-23*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	3			5			CAKDWDW	in-frame	+					
+BLOOD-HC14_978		IGHV3-72*01 F		98.3				IGHJ6*02 F				IGHD3-16*02 F	2			5			CARWGGW	in-frame	+					
+BLOOD-HC15_314		IGHV3-7*01 F		95.14				IGHJ4*02 F				IGHD6-25*01 F	2			5			CSTAAYW	in-frame	+					
+BLOOD-HC15_395		IGHV4-34*01 F		95.09				IGHJ1*01 F				IGHD1-1*01 F	1			5			CATRTKW	in-frame	+					
+BLOOD-HC17_17		IGHV3-15*01 F		100				IGHJ6*02 F				IGHD6-19*01 F	1			5			CTTSGVW	in-frame	+					
+BLOOD-HC17_651		IGHV1-69*01 F		100				IGHJ5*02 F				IGHD6-19*01 F	2			5			CASGGLW	in-frame	+					
+BLOOD-HC17_864		IGHV1-24*01 F		100				IGHJ4*02 F				IGHD5-18*01 F	2			5			CATGFLW	in-frame	+					
+BLOOD-HC17_1120		IGHV3-49*04 F		100				IGHJ4*02 F								5			CTIVDYW	in-frame	+					
+BLOOD-HC18_645		IGHV4-39*01 F		100				IGHJ4*02 F				IGHD3-10*01 F	3			5			CGGFDYW	in-frame	+					
+BLOOD-HC18_1809		IGHV3-15*01 F		100				IGHJ3*02 F				IGHD3-16*01 F	3			5			CTLKGIW	in-frame	+					
+BLOOD-HC19_39		IGHV3-48*03 F		100				IGHJ4*02 F				IGHD6-25*01 F	2			5			CAVEEGW	in-frame	+					
+BLOOD-HC2_41		IGHV3-30*18 F		100				IGHJ4*02 F				IGHD3-10*01 F	1			5			CANLIDW	in-frame	+					
+BLOOD-HC21_95		IGHV3-48*03 F		100				IGHJ4*02 F								5			CARVDYW	in-frame	+					
+BLOOD-HC21_840		IGHV1-2*02 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	2			5			CASPGVW	in-frame	+					
+BLOOD-HC23_95		IGHV3-48*02 F		100				IGHJ5*02 F				IGHD5-18*01 F	2			5			CASRFTW	in-frame	+					
+BLOOD-HC25_6		IGHV3-9*01 F		100				IGHJ4*02 F								5			CATHDYW	in-frame	+					
+BLOOD-HC25_383		IGHV3-7*01 F		97.22				IGHJ1*01 F				IGHD6-19*01 F	3			5			CAKGPVW	in-frame	+					
+BLOOD-HC27_1693		IGHV1-2*06 F		100				IGHJ4*02 F				IGHD1-1*01 F	1			5			CATTYYW	in-frame	+					
+BLOOD-HC28_2		IGHV3-7*03 F		100				IGHJ5*02 F				IGHD1-1*01 F	2			5			CARGRTW	in-frame	+					
+BLOOD-HC28_4		IGHV3-9*01 F		100				IGHJ4*02 F								5			CAKADYW	in-frame	+					
+BLOOD-HC31_463		IGHV7-4-1*02 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CARAGYW	in-frame	+					
+BLOOD-HC31_482		IGHV1-69*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CARGSYW	in-frame	+					
+BLOOD-HC32_251		IGHV4-39*07 F		99.66				IGHJ6*02 F								5			CYGMDVW	in-frame	+					
+BLOOD-HC33_4		IGHV4-31*03 F		100				IGHJ4*02 F				IGHD1-26*01 F	3			5			CARGSVW	in-frame	+					
+BLOOD-HC34_185		IGHV3-53*01 F		100				IGHJ4*02 F								5			CARIDYW	in-frame	+					
+BLOOD-HC34_570		IGHV4-34*01 F		94.74				IGHJ4*02 F				IGHD6-25*01 F	3			5			CATRAEW	in-frame	+					
+BLOOD-HC35_148		IGHV3-15*01 F		98.3				IGHJ4*02 F				IGHD5-12*01 F	1			5			CKDSDYW	in-frame	+					
+BLOOD-HC37_695		IGHV3-48*02 F		98.61				IGHJ4*02 F				IGHD7-27*01 F	3			5			CARDWGW	in-frame	+					
+BLOOD-HC37_720		IGHV3-7*01 F		97.57				IGHJ4*02 F				IGHD2-15*01 F	3			5			CTLFDYW	in-frame	+					
+BLOOD-HC38_148		IGHV4-31*03 F		98.28				IGHJ5*02 F								5			CARGPTW	in-frame	+					
+BLOOD-HC4_53		IGHV3-15*01 F		100				IGHJ5*02 F				IGHD4-17*01 F	3			5			CTTGVAW	in-frame	+					
+BLOOD-HC4_527		IGHV3-23*01 F		100				IGHJ4*02 F								5			CAKAYYW	in-frame	+					
+BLOOD-HC40_9		IGHV3-66*01 F		100				IGHJ1*01 F				IGHD6-6*01 F	1			5			CARVSSW	in-frame	+					
+BLOOD-HC40_673		IGHV1-24*01 F		93.75				IGHJ6*02 F				IGHD5-24*01 ORF	3			5			CNNLEVW	in-frame	+					
+BLOOD-HC40_826		IGHV1-2*02 F		100				IGHJ5*02 F				IGHD3-22*01 F	1			5			CERILLW	in-frame	+					
+BLOOD-HC41_34		IGHV3-33*01 F		100				IGHJ6*02 F				IGHD7-27*01 F	3			5			CARWEVW	in-frame	+					
+BLOOD-HC41_244		IGHV3-73*02 F		97.28				IGHJ1*01 F								5			CTTQQYW	in-frame	+					
+BLOOD-HC42_697		IGHV3-48*03 F		98.96				IGHJ4*02 F								5			CARWDYW	in-frame	+					
+BLOOD-HC42_938		IGHV3-15*01 F		97.28				IGHJ4*02 F								5			CSTEDDW	in-frame	+					
+BLOOD-HC44_75		IGHV3-15*07 F		98.64				IGHJ4*02 F								5			CSTDGYW	in-frame	+					
+BLOOD-HC45_31		IGHV3-30-3*01 F		95.83				IGHJ4*02 F				IGHD6-6*01 F	1			5			CGSFHYW	in-frame	+					
+BLOOD-HC46_539		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD4-23*01 ORF	3			5			CTTVGDW	in-frame	+					
+BLOOD-HC48_193		IGHV3-23*04 F		100				IGHJ4*02 F				IGHD7-27*01 F	1			5			CDAGEYW	in-frame	+					
+BLOOD-HC48_994		IGHV1-69*06 F		100				IGHJ5*02 F				IGHD2-2*02 F	1			5			CARLDRW	in-frame	+					
+BLOOD-HC49_1033		IGHV3-21*01 F		100				IGHJ4*02 F				IGHD6-13*01 F	2			5			CASASGW	in-frame	+					
+BLOOD-HC49_1197		IGHV4-39*01 F		100				IGHJ1*01 F				IGHD6-6*01 F	1			5			CASTSNW	in-frame	+					
+BLOOD-HC49_1408		IGHV1-69*01 F		100				IGHJ4*02 F				IGHD2-2*02 F	2			5			CACGTDW	in-frame	+					
+BLOOD-HC5_4		IGHV4-4*02 F		97.92				IGHJ4*02 F				IGHD4-17*01 F	3			5			CATGSFW	in-frame	+					
+BLOOD-HC5_21		IGHV3-23*01 F		98.61				IGHJ5*02 F				IGHD5-12*01 F	2			5			CGPPLPW	in-frame	+					
+BLOOD-HC5_61		IGHV3-53*01 F		100				IGHJ4*02 F								5			CARDLYW	in-frame	+					
+BLOOD-HC5_125		IGHV3-7*03 F		97.57				IGHJ4*02 F				IGHD1-26*01 F	1			5			CARGAWW	in-frame	+					
+BLOOD-HC5_569		IGHV1-24*01 F		98.61				IGHJ4*02 F				IGHD1-26*01 F	3			5			CATGRNW	in-frame	+					
+BLOOD-HC5_1304		IGHV3-7*03 F		99.65				IGHJ4*02 F				IGHD4-17*01 F	2			5			CTDYADW	in-frame	+					
+BLOOD-HC5_2959		IGHV3-74*01 F		100				IGHJ4*02 F								5			CARDDYW	in-frame	+					
+BLOOD-HC51_43		IGHV3-21*06 F		92.71				IGHJ4*02 F				IGHD4-17*01 F	3			5			CADTAYW	in-frame	+					
+BLOOD-HC51_362		IGHV3-15*01 F		100				IGHJ4*02 F								5			CTTIDYW	in-frame	+					
+BLOOD-HC51_948		IGHV3-11*01 F		100				IGHJ5*02 F				IGHD4-17*01 F	1			5			CSRGENW	in-frame	+					
+BLOOD-HC51_1590		IGHV2-5*02 F		100				IGHJ4*02 F								5			CAHRHYW	in-frame	+					
+BLOOD-HC51_2137		IGHV4-39*01 F		93.13				IGHJ4*02 F								5			CGRSVSW	in-frame	+					
+BLOOD-HC52_719		IGHV3-7*01 F		95.14				IGHJ5*02 F								5			CAREYTW	in-frame	+					
+BLOOD-HC53_463		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD4-23*01 ORF	2			5			CTSGGYW	in-frame	+					
+BLOOD-HC53_1455		IGHV3-23*04 F		95.14				IGHJ4*02 F				IGHD4-17*01 F	2			5			CDGSDFW	in-frame	+					
+BLOOD-HC55_231		IGHV3-21*01 F		100				IGHJ4*02 F				IGHD1-26*01 F	3			5			CAGGVYW	in-frame	+					
+BLOOD-HC55_969		IGHV3-23*01 F		92.36				IGHJ4*02 F				IGHD5-12*01 F	2			5			CANGHFW	in-frame	+					
+BLOOD-HC56_61		IGHV3-66*01 F		96.14				IGHJ4*02 F								5			CARDDYW	in-frame	+					
+BLOOD-HC56_432		IGHV3-15*01 F		96.94				IGHJ4*02 F				IGHD4-23*01 ORF	2			5			CIGGWGW	in-frame	+					
+BLOOD-HC56_2825		IGHV3-73*02 F		100				IGHJ4*02 F				IGHD7-27*01 F	3			5			CIPGGVW	in-frame	+					
+BLOOD-HC56_2826		IGHV3-73*02 F		99.66				IGHJ1*01 F				IGHD2-21*01 F	3			5			CTLIRDW	in-frame	+					
+BLOOD-HC57_194		IGHV3-30*01 F		94.44				IGHJ6*02 F								5			CSSMDVW	in-frame	+					
+BLOOD-HC58_283		IGHV4-39*01 F		95.53				IGHJ3*02 F				IGHD4-17*01 F	2			5			CAGRERW	in-frame	+					
+BLOOD-HC59_7		IGHV4-31*03 F		100				IGHJ4*02 F				IGHD4-23*01 ORF	3			5			CAAGGYW	in-frame	+					
+BLOOD-HC61_295		IGHV3-23*01 F		87.15				IGHJ1*01 F				IGHD2-21*02 F	2			5			CIGAWKW	in-frame	+					
+BLOOD-HC61_314		IGHV1-8*01 F		97.57				IGHJ4*02 F								5			CSRVDYW	in-frame	+					
+BLOOD-HC65_17		IGHV4-4*02 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CATLGFW	in-frame	+					
+BLOOD-HC65_326		IGHV1-69*02 F		100				IGHJ6*02 F								5			CARREVW	in-frame	+					
+BLOOD-HC65_1041		IGHV3-30*18 F		96.18				IGHJ1*01 F				IGHD1-1*01 F	1			5			CAKSTDW	in-frame	+					
+BLOOD-HC66_257		IGHV3-11*01 F		98.61				IGHJ5*02 F				IGHD2-21*01 F	3			5			CTRDIRW	in-frame	+					
+BLOOD-HC66_491		IGHV3-23*01 F		100				IGHJ4*02 F								5			CANDDYW	in-frame	+					
+BLOOD-HC66_1121		IGHV3-48*02 F		87.5				IGHJ4*02 F				IGHD3-16*02 F	2			5			CASLSVW	in-frame	+					
+BLOOD-HC66_1630		IGHV3-7*01 F		98.61				IGHJ4*02 F				IGHD7-27*01 F	2			5			CASLGYW	in-frame	+					
+BLOOD-HC66_1852		IGHV3-15*07 F		94.9				IGHJ5*01 F				IGHD2-21*01 F	2			5			CTSHFFW	in-frame	+					
+BLOOD-HC67_555		IGHV3-15*01 F		96.26				IGHJ4*02 F				IGHD1-1*01 F	2			5			CTQFDYW	in-frame	+					
+BLOOD-HC67_1100		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD1-1*01 F	2			5			CTTQGYW	in-frame	+					
+BLOOD-HC67_1818		IGHV3-48*02 F		100				IGHJ4*02 F				IGHD7-27*01 F	1			5			CARDGDW	in-frame	+					
+BLOOD-HC68_1526		IGHV3-30*02 F		94.44				IGHJ4*02 F				IGHD2-2*02 F	3			5			CANIYFW	in-frame	+					
+BLOOD-HC69_113		IGHV4-34*01 F		100				IGHJ3*02 F				IGHD1-1*01 F	3			5			CARANIW	in-frame	+					
+BLOOD-HC69_1728		IGHV5-51*01 F		100				IGHJ4*02 F								5			CASSGYW	in-frame	+					
+BLOOD-HC69_3052		IGHV3-7*01 F		90.97				IGHJ5*02 F				IGHD5-18*01 F	3			5			CVRDDGW	in-frame	+					
+BLOOD-HC71_469		IGHV3-11*06 F		100				IGHJ4*02 F				IGHD4-17*01 F	2			5			CARDGYW	in-frame	+					
+BLOOD-HC76_348		IGHV1-8*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CASRLGW	in-frame	+					
+BLOOD-HC79_130		IGHV3-23*01 F		100				IGHJ4*02 F				IGHD6-25*01 F	2			5			CSAIDYW	in-frame	+					
+BLOOD-HC79_249		IGHV3-7*01 F		95.83				IGHJ4*02 F								5			CARAYSW	in-frame	+					
+BLOOD-HC79_601		IGHV3-15*07 F		97.62				IGHJ4*02 F				IGHD4-11*01 ORF	3			5			CTTPVTW	in-frame	+					
+BLOOD-HC8_156		IGHV3-30*18 F		100				IGHJ4*02 F				IGHD1-7*01 F	3			5			CAKGDCW	in-frame	+					
+BLOOD-HC8_843		IGHV3-15*01 F		99.66				IGHJ4*02 F				IGHD7-27*01 F	3			5			CTTGGSW	in-frame	+					
+BLOOD-HC8_870		IGHV1-8*01 F		100				IGHJ3*02 F								5			CARNSIW	in-frame	+					
+BLOOD-HC8_12183		IGHV3-30-3*01 F		96.88				IGHJ4*02 F								5			CAKGDCW	in-frame	+					
+BLOOD-HC80_131		IGHV3-48*01 F		100				IGHJ4*02 F				IGHD2-15*01 F	2			5			CASRSSW	in-frame	+					
+BLOOD-HC80_488		IGHV3-48*01 F		100				IGHJ1*01 F				IGHD1-14*01 ORF	3			5			CATLRGW	in-frame	+					
+BLOOD-HC80_1780		IGHV3-48*01 F		98.26				IGHJ5*02 F				IGHD7-27*01 F	2			5			CARGGVW	in-frame	+					
+BLOOD-HC80_2070		IGHV4-39*01 F		99.66				IGHJ5*02 F				IGHD4-11*01 ORF	3			5			CASAVPW	in-frame	+					
+BLOOD-HC81_1412		IGHV1-69*01 F		100				IGHJ1*01 F								5			CARDGHW	in-frame	+					
+BLOOD-HC82_65		IGHV1-18*01 F		100				IGHJ4*02 F								5			CARDSYW	in-frame	+					
+BLOOD-HC82_103		IGHV3-23*01 F		98.96				IGHJ1*01 F								5			CAKSPYW	in-frame	+					
+BLOOD-HC82_111		IGHV1-18*01 F		99.65				IGHJ3*02 F								5			CNAFDIW	in-frame	+					
+BLOOD-HC82_807		IGHV3-15*01 F		100				IGHJ4*02 F								5			CTTEDYW	in-frame	+					
+BLOOD-HC82_1115		IGHV3-49*04 F		100				IGHJ5*02 F				IGHD6-6*01 F	2			5			CTRAALW	in-frame	+					
+BLOOD-HC83_315		IGHV3-21*01 F		100				IGHJ1*01 F								5			CAREHDW	in-frame	+					
+BLOOD-HC83_1072		IGHV3-48*03 F		99.65				IGHJ4*02 F				IGHD7-27*01 F	1			5			CATEGYW	in-frame	+					
+BLOOD-HC83_1179		IGHV3-15*01 F		94.22				IGHJ1*01 F				IGHD6-6*01 F	2			5			CTTSRHW	in-frame	+					
+BLOOD-HC84_240		IGHV1-18*01 F		100				IGHJ4*02 F				IGHD4-23*01 ORF	2			5			CARDGSW	in-frame	+					
+BLOOD-HC85_21		IGHV4-4*07 F		94.74				IGHJ5*01 F				IGHD2-15*01 F	2			5			CAGRGSW	in-frame	+					
+BLOOD-HC85_547		IGHV4-4*07 F		93.33				IGHJ4*02 F				IGHD3-9*01 F	2			5			CMNGGYW	in-frame	+					
+BLOOD-HC85_934		IGHV3-15*01 F		93.2				IGHJ4*02 F				IGHD2-21*01 F	1			5			CATRFEW	in-frame	+					
+BLOOD-HC85_1969		IGHV4-61*10 (F)		92.63				IGHJ4*02 F				IGHD2-15*01 F	2			5			CAGRGYW	in-frame	+					
+BLOOD-HC86_158		IGHV3-9*01 F		97.92				IGHJ4*02 F								5			CANGDYW	in-frame	+					
+BLOOD-HC86_546		IGHV4-30-4*08 (F)		94.79				IGHJ4*02 F				IGHD3-16*01 F	1			5			CGNLDRW	in-frame	+					
+BLOOD-HC86_2152		IGHV3-7*01 F		93.4				IGHJ4*02 F								5			CATGDYW	in-frame	+					
+BLOOD-HC86_3165		IGHV3-49*05 F		100				IGHJ1*01 F								5			CTRDRHW	in-frame	+					
+BLOOD-HC87_439		IGHV3-74*03 F		90.62				IGHJ5*02 F				IGHD5-18*01 F	1			5			CATDLAW	in-frame	+					
+BLOOD-HC88_25		IGHV3-20*01 F		100				IGHJ4*02 F								5			CARGGYW	in-frame	+					
+BLOOD-HC88_124		IGHV3-15*01 F		98.98				IGHJ5*02 F								5			CTTIDRW	in-frame	+					
+BLOOD-HC89_41		IGHV3-21*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	1			5			CARDGVW	in-frame	+					
+BLOOD-HC91_145		IGHV3-48*02 F		92.01				IGHJ3*01 F				IGHD6-19*01 F	2			5			CAVTGVW	in-frame	+					
+BLOOD-HC94_175		IGHV3-7*01 F		92.36				IGHJ1*01 F				IGHD2-21*02 F	2			5			CATDWRW	in-frame	+					
+BLOOD-HC95_117		IGHV3-48*03 F		98.26				IGHJ5*01 F				IGHD1-26*01 F	2			5			CAWVGYW	in-frame	+					
+BLOOD-HC96_304		IGHV3-15*01 F		100				IGHJ4*02 F								5			CTTESYW	in-frame	+					
+BLOOD-HC97_291		IGHV3-20*04 F		97.92				IGHJ4*02 F				IGHD4-23*01 ORF	3			5			CARGVDW	in-frame	+					
+BLOOD-HC97_842		IGHV4-38-2*03 F		100				IGHJ4*02 F				IGHD3-10*01 F	3			5			CARDINW	in-frame	+					
+BLOOD-HC98_5		IGHV3-23*01 F		95.39				IGHJ1*01 F								5			CARGPFW	in-frame	+					
+BLOOD-HC98_13		IGHV3-30*03 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CASRDYW	in-frame	+					
+CLLGreek-E19104_444		IGHV3-11*01 F		89.24				IGHJ4*02 F				IGHD3-10*01 F	2			5			CARSFHW	in-frame	+					
+CLLGreek-E19122_648		IGHV3-15*01 F		95.92				IGHJ5*02 F								5			CTTGIRW	in-frame	+					
+CLLGreek-E19156_1211		IGHV3-48*04 F		94.04				IGHJ4*02 F				IGHD6-19*01 F	1			5			CARVGFW	in-frame	+					
+CLLGreek-E19191_1219		IGHV3-7*01 F		98.61				IGHJ4*02 F								5			CARDLSW	in-frame	+					
+CLLGreek-E19203_668		IGHV3-74*01 F		100				IGHJ4*02 F								5			CARDRYW	in-frame	+					
+CLLGreek-E19203_2361		IGHV3-15*07 F		96.94				IGHJ4*02 F								5			CTYYDYW	in-frame	+					
+CLLGreek-E20074_31		IGHV3-48*01 F		97.22				IGHJ4*02 F				IGHD1-26*01 F	2			5			CADLRNW	in-frame	+					
+CLLGreek-E23035_809		IGHV3-7*01 F		98.26				IGHJ4*02 F								5			CASPLYW	in-frame	+					
+CLLGreek-E24071_346		IGHV3-7*01 F		95.14				IGHJ4*02 F				IGHD3-10*01 F	2			5			CARGSSW	in-frame	+					
+CLLGreek-E24077_934		IGHV3-53*01 F		95.44				IGHJ4*02 F								5			CARGPFW	in-frame	+					
+CLLGreek-E24077_1272		IGHV1-18*01 F		97.92				IGHJ5*02 F				IGHD1-1*01 F	1			5			CARGPAW	in-frame	+					
+CLLGreek-E24080_857		IGHV3-53*02 F		96.84				IGHJ5*01 F				IGHD1-26*01 F	3			5			CAGIGYW	in-frame	+					
+CLLGreek-E24080_858		IGHV3-73*02 F		100				IGHJ4*02 F				IGHD6-25*01 F	1			5			CTRSGYW	in-frame	+					
+CLLGreek-E24081_457		IGHV3-15*07 F		100				IGHJ4*02 F				IGHD1-1*01 F	1			5			CTNTGYW	in-frame	+					
+CLLGreek-E24081_887		IGHV3-15*07 F		100				IGHJ5*01 F								5			CTTPFSW	in-frame	+					
+CLLGreek-E24296IG_306		IGHV1-18*01 F		98.96				IGHJ6*02 F								5			CARVDVW	in-frame	+					
+CLLGreek-E24296IG_1494		IGHV3-64D*06 F		100				IGHJ4*02 F				IGHD1-26*01 F	1			5			CVGPTNW	in-frame	+					
+CLLGreek-E24296IG_3710		IGHV3-7*02 F		97.22				IGHJ4*02 F								5			CASLDYW	in-frame	+					
+CLLGreek-E24319IG_232		IGHV1-8*01 F		100				IGHJ1*01 F				IGHD2-2*01 F	2			5			CARGYQW	in-frame	+					
+CLLGreek-E24319IG_871		IGHV3-7*03 F		96.53				IGHJ5*02 F								5			CAREIAW	in-frame	+					
+CLLGreek-E24319IG_7365		IGHV3-23*01 F		93.06				IGHJ4*02 F				IGHD3-22*01 F	3			5			CEVRGGW	in-frame	+					
+CLLGreek-E24370IG_4954		IGHV3-49*04 F		85.71				IGHJ4*02 F				IGHD7-27*01 F	3			5			CVRGGYW	in-frame	+					
+CLLGreek-E24390IG_551		IGHV3-9*01 F		96.18				IGHJ6*02 F								5			CAKIDVW	in-frame	+					
+CLLGreek-E25022BCR_3844		IGHV3-74*01 F		100				IGHJ6*03 F								5			CAHLDVW	in-frame	+					
+CLLGreek-E25022BCR_8658		IGHV3-23*01 F		95.83				IGHJ4*02 F				IGHD2-21*01 F	2			5			CAGGGRW	in-frame	+					
+CLLGreek-E25026BCR_851		IGHV3-53*02 F		89.12				IGHJ5*02 F				IGHD5-12*01 F	3			5			CATRSAW	in-frame	+					
+CLLGreek-E25034BCR_690		IGHV3-21*01 F		94.79				IGHJ1*01 F				IGHD6-6*01 F	1			5			CADTSYW	in-frame	+					
+CLLGreek-E25034BCR_872		IGHV3-15*01 F		100				IGHJ3*01 F				IGHD6-25*01 F	1			5			CTTRGPW	in-frame	+					
+CLLGreek-E25043BCR_4273		IGHV3-23*01 F		97.92				IGHJ1*01 F				IGHD1-1*01 F	2			5			CAKRRQW	in-frame	+					
+CLLGreek-E25044BCR_2745		IGHV3-7*01 F		96.18				IGHJ1*01 F								5			CVRGAQW	in-frame	+					
+CLLGreek-E25049BCR_485		IGHV3-15*01 F		92.52				IGHJ4*02 F				IGHD7-27*01 F	3			5			CVWGDYW	in-frame	+					
+CLLGreek-E25051BCR_664		IGHV3-7*01 F		87.02				IGHJ4*02 F				IGHD5-12*01 F	3			5			CASGSVW	in-frame	+					
+CLLGreek-E25051BCR_1235		IGHV3-74*01 F		95.49				IGHJ4*02 F								5			CATFEYW	in-frame	+					
+CLLGreek-E25051BCR_3150		IGHV4-34*01 F		95.79				IGHJ4*02 F				IGHD1-1*01 F	2			5			CATRHSW	in-frame	+					
+CLLGreek-E25053BCR_782		IGHV3-21*01 F		100				IGHJ4*02 F								5			CARGDYW	in-frame	+					
+CLLGreek-E25056BCR_601		IGHV3-74*01 F		90.97				IGHJ5*02 F								5			CTSDEGW	in-frame	+					
+CLLGreek-IG7436_83		IGHV4-39*01 F		100				IGHJ4*02 F								5			CEGFDYW	in-frame	+					
+CLLGreek-IG7436_310		IGHV3-74*01 F		100				IGHJ5*02 F				IGHD3-22*01 F	1			5			CASVLLW	in-frame	+					
+CLLGreek-IG7487_3718		IGHV3-30*18 F		100				IGHJ3*02 F								5			CAKTDIW	in-frame	+					
+CLLGreek-IG7563_375		IGHV1-69*02 F		100				IGHJ5*02 F				IGHD6-25*01 F	1			5			CADSSTW	in-frame	+					
+CLLGreek-IG7563_718		IGHV4-61*02 F		100				IGHJ4*02 F				IGHD6-13*01 F	1			5			CATNSSW	in-frame	+					
+CLLGreek-IG7942_580		IGHV3-21*01 F		100				IGHJ4*02 F				IGHD2-2*01 F	2			5			CATKAYW	in-frame	+					
+CLLGreek-IG7962_737		IGHV4-59*01 F		100				IGHJ5*02 F				IGHD1-26*01 F	3			5			CASGRTW	in-frame	+					
+CLLGreek-IG8041_3227		IGHV3-73*02 F		95.58				IGHJ3*02 F				IGHD6-19*01 F	3			5			CTHWTIW	in-frame	+					
+CLLGreek-IG8044_1204		IGHV3-64D*06 F		96.18				IGHJ4*02 F				IGHD4-11*01 ORF	2			5			CVSYSRW	in-frame	+					
+CLLGreek-IG8105_817		IGHV3-49*05 F		100				IGHJ4*02 F								5			CTRPDYW	in-frame	+					
+CLLGreek-IG8113_28		IGHV3-33*01 F		100				IGHJ6*02 F				IGHD1-1*01 F	2			5			CARGEGW	in-frame	+					
+CLLGreek-IG8117_618		IGHV3-11*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	3			5			CARGGGW	in-frame	+					
+CLLGreek-IG8118_465		IGHV3-53*01 F		100				IGHJ1*01 F								5			CARDQSW	in-frame	+					
+CLLGreek-IG8118_778		IGHV3-74*01 F		94.79				IGHJ1*01 F								5			CVRDLAW	in-frame	+					
+CLLGreek-IG8125_819		IGHV3-7*01 F		93.06				IGHJ4*02 F				IGHD2-2*01 F	3			5			CARDSVW	in-frame	+					
+CLLGreek-IG8126_2579		IGHV4-34*01 F		98.6				IGHJ4*02 F								5			CGNVAYW	in-frame	+					
+CLLGreek-IG8132_1729		IGHV4-34*01 F		99.65				IGHJ4*02 F				IGHD6-13*01 F	2			5			CARSAYW	in-frame	+					
+CLLGreek-IG8132_1826		IGHV3-15*01 F		93.88				IGHJ4*02 F				IGHD6-19*01 F	1			5			CSRGHNW	in-frame	+					
+CLLGreek-IG8132_8680		IGHV3-7*01 F		95.14				IGHJ4*02 F				IGHD2-2*02 F	1			5			CARDYRW	in-frame	+					
+CLLGreek-IG8140_1186		IGHV3-15*07 F		97.28				IGHJ4*02 F				IGHD2-21*01 F	3			5			CTTVPDW	in-frame	+					
+CLLGreek-IG8141_1233		IGHV3-7*01 F		93.75				IGHJ4*02 F				IGHD2-2*01 F	3			5			CARDSVW	in-frame	+					
+CLLGreek-IG8150_957		IGHV4-34*01 F		96.84				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CADRTEW	in-frame	+					
+CLLGreek-IG8184_356		IGHV3-33*01 F		95.39				IGHJ4*02 F								5			CTTFDYW	in-frame	+					
+CLLGreek-IG8185_505		IGHV3-11*01 F		95.49				IGHJ5*02 F				IGHD6-19*01 F	1			5			CTCRGAW	in-frame	+					
+CLLGreek-IG8228_1052		IGHV3-23*01 F		100				IGHJ4*02 F				IGHD2-21*01 F	2			5			CAKEYFW	in-frame	+					
+CLLGreek-IG8238_957		IGHV4-4*02 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CVGGGYW	in-frame	+					
+CLLGreek-IG8240_5		IGHV3-7*05 F		93.4				IGHJ4*02 F				IGHD6-6*01 F	2			5			CARDARW	in-frame	+					
+CLLGreek-IG8258_734		IGHV3-30*03 F		100				IGHJ4*02 F				IGHD1-1*01 F	3			5			CDNGALW	in-frame	+					
+CLLGreek-IG8258_737		IGHV3-33*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CARVGHW	in-frame	+					
+CLLGreek-IG8263_4930		IGHV3-53*01 F		90.88				IGHJ5*02 F				IGHD1-26*01 F	1			5			CATRGRW	in-frame	+					
+CLLGreek-IG8270_423		IGHV3-15*01 F		100				IGHJ4*02 F								5			CTTGVYW	in-frame	+					
+CLLGreek-IG8273_630		IGHV3-7*01 F		94.1				IGHJ5*02 F								5			CAKDGHW	in-frame	+					
+CLLGreek-IG8275_632		IGHV3-7*03 F		94.44				IGHJ4*02 F				IGHD1-26*01 F	1			5			CAKGAYW	in-frame	+					
+CLLGreek-IG8277_2927		IGHV3-23*04 F		97.57				IGHJ1*01 F				IGHD2-2*01 F	3			5			CAKDRRW	in-frame	+					
+CLLGreek-P16701_329		IGHV3-33*01 F		96.88				IGHJ4*02 F								5			CATSVSW	in-frame	+					
+CLLGreek-P40169_1867		IGHV3-33*01 F		90.97				IGHJ4*02 F								5			CSIFECW	in-frame	+					
+CLLGreek-P40169_2959		IGHV3-7*01 F		92.71				IGHJ4*02 F				IGHD5-24*01 ORF	1			5			CVRAMYW	in-frame	+					
+HAEM-bMBL-1_2176		IGHV4-39*01 F		96.91				IGHJ3*02 F				IGHD1-26*01 F	1			5			CATPTTW	in-frame	+					
+HAEM-bMBL-10_5157		IGHV3-23*01 F		100				IGHJ1*01 F				IGHD7-27*01 F	1			5			CAKEREW	in-frame	+					
+HAEM-bMBL-10_5892		IGHV3-15*01 F		99.66				IGHJ5*01 F				IGHD1-14*01 ORF	3			5			CNQIDYW	in-frame	+					
+HAEM-bMBL-10_6680		IGHV1-18*01 F		97.92				IGHJ4*02 F								5			CARGDYW	in-frame	+					
+HAEM-bMBL-10_6893		IGHV4-4*02 F		100				IGHJ4*02 F								5			CARDQYW	in-frame	+					
+HAEM-bMBL-12_276		IGHV3-74*01 F		92.01				IGHJ4*02 F				IGHD5-18*01 F	3			5			CYIEGYW	in-frame	+					
+HAEM-bMBL-12_1104		IGHV3-15*01 F		95.92				IGHJ6*02 F				IGHD5-24*01 ORF	1			5			CMSRLVW	in-frame	+					
+HAEM-bMBL-13_400		IGHV4-30-2*01 F		100				IGHJ1*01 F				IGHD1-14*01 ORF	1			5			CGTWTHW	in-frame	+					
+HAEM-bMBL-13_1000		IGHV3-23*01 F		94.79				IGHJ4*02 F								5			CANERYW	in-frame	+					
+HAEM-bMBL-13_2417		IGHV3-23*01 F		89.93				IGHJ5*02 F				IGHD7-27*01 F	3			5			CAGNWDW	in-frame	+					
+HAEM-bMBL-13_3202		IGHV3-74*01 F		99.65				IGHJ5*02 F				IGHD3-16*01 F	1			5			CARTLNW	in-frame	+					
+HAEM-bMBL-13_4240		IGHV3-48*03 F		87.85				IGHJ5*02 F				IGHD7-27*01 F	1			5			CTTRGVW	in-frame	+					
+HAEM-bMBL-13_5927		IGHV3-21*01 F		100				IGHJ5*02 F								5			CAREFAW	in-frame	+					
+HAEM-bMBL-13_6205		IGHV3-30*18 F		93.4				IGHJ1*01 F				IGHD5-18*01 F	2			5			CANFELW	in-frame	+					
+HAEM-bMBL-13_6742		IGHV3-7*03 F		96.88				IGHJ4*02 F				IGHD1-1*01 F	1			5			CAGGGYW	in-frame	+					
+HAEM-bMBL-13_7064		IGHV3-53*04 F		94.74				IGHJ5*02 F								5			CAKDVTW	in-frame	+					
+HAEM-bMBL-13_9494		IGHV3-23*01 F		100				IGHJ4*02 F								5			CAKDFDW	in-frame	+					
+HAEM-bMBL-14_2616		IGHV3-15*01 F		91.16				IGHJ4*02 F				IGHD1-1*01 F	1			5			CATDTTW	in-frame	+					
+HAEM-bMBL-14_6083		IGHV3-53*01 F		100				IGHJ5*02 F				IGHD6-13*01 F	1			5			CASSSRW	in-frame	+					
+HAEM-bMBL-14_6622		IGHV4-61*01 F		100				IGHJ1*01 F				IGHD1-1*01 F	1			5			CASPTRW	in-frame	+					
+HAEM-bMBL-14_7895		IGHV3-53*01 F		100				IGHJ4*02 F				IGHD1-26*01 F	3			5			CARRDCW	in-frame	+					
+HAEM-bMBL-14_8222		IGHV1-2*02 F		92.01				IGHJ4*01 F				IGHD1-26*01 F	1			5			CEVGDYW	in-frame	+					
+HAEM-bMBL-14_8617		IGHV3-15*01 F		97.96				IGHJ4*02 F								5			CTTGEYW	in-frame	+					
+HAEM-bMBL-14_9865		IGHV3-7*01 F		89.93				IGHJ4*02 F				IGHD6-13*01 F	3			5			CMKLANW	in-frame	+					
+HAEM-bMBL-17_3882		IGHV3-23*01 F		93.06				IGHJ4*01 F				IGHD1-26*01 F	1			5			CAGAGYW	in-frame	+					
+HAEM-bMBL-17_4200		IGHV3-11*01 F		100				IGHJ6*02 F								5			CASVDVW	in-frame	+					
+HAEM-bMBL-17_4228		IGHV3-48*02 F		100				IGHJ4*02 F								5			CARDIDW	in-frame	+					
+HAEM-bMBL-17_4631		IGHV3-73*02 F		93.2				IGHJ4*02 F								5			CTILDYW	in-frame	+					
+HAEM-bMBL-17_4977		IGHV1-58*01 F		100				IGHJ4*02 F								5			CAADRYW	in-frame	+					
+HAEM-bMBL-17_5253		IGHV3-7*01 F		96.88				IGHJ4*02 F				IGHD4-17*01 F	3			5			CATVDYW	in-frame	+					
+HAEM-bMBL-17_6390		IGHV3-23*01 F		95.83				IGHJ1*01 F								5			CARDQHW	in-frame	+					
+HAEM-bMBL-17_7351		IGHV3-21*01 F		100				IGHJ4*02 F								5			CARDVDW	in-frame	+					
+HAEM-bMBL-17_11543		IGHV3-21*01 F		100				IGHJ3*02 F								5			CARSDIW	in-frame	+					
+HAEM-bMBL-19_2486		IGHV3-23*01 F		97.92				IGHJ1*01 F				IGHD6-13*01 F	1			5			CAKGRRW	in-frame	+					
+HAEM-bMBL-19_3462		IGHV3-53*04 F		96.49				IGHJ5*01 F								5			CARDISW	in-frame	+					
+HAEM-bMBL-19_4504		IGHV4-39*07 F		92.1				IGHJ4*02 F				IGHD3-10*01 F	1			5			CASLIVW	in-frame	+					
+HAEM-bMBL-19_4580		IGHV3-11*01 F		97.22				IGHJ1*01 F								5			CARTRQW	in-frame	+					
+HAEM-bMBL-19_4629		IGHV3-7*01 F		99.31				IGHJ1*01 F				IGHD1-14*01 ORF	3			5			CARDRIW	in-frame	+					
+HAEM-bMBL-19_4637		IGHV3-23*01 F		100				IGHJ4*02 F				IGHD4-23*01 ORF	1			5			CAKKVNW	in-frame	+					
+HAEM-bMBL-19_7698		IGHV1-24*01 F		100				IGHJ3*02 F								5			CSAFDIW	in-frame	+					
+HAEM-bMBL-3_1044		IGHV3-23*01 F		100				IGHJ4*02 F				IGHD6-6*01 F	1			5			CATSGYW	in-frame	+					
+HAEM-bMBL-3_1679		IGHV3-15*01 F		97.28				IGHJ4*02 F				IGHD7-27*01 F	1			5			CTTDGYW	in-frame	+					
+HAEM-MBL-1_2176		IGHV4-39*01 F		96.91				IGHJ3*02 F				IGHD1-26*01 F	1			5			CATPTTW	in-frame	+					
+HAEM-MBL-2_935		IGHV3-7*01 F		97.92				IGHJ4*02 F								5			CARDHYW	in-frame	+					
+HAEM-MBL-2_1291		IGHV3-7*01 F		96.88				IGHJ4*02 F				IGHD1-1*01 F	2			5			CARGERW	in-frame	+					
+HAEM-MBL-4_1239		IGHV3-7*01 F		95.49				IGHJ5*02 F				IGHD7-27*01 F	2			5			CASEGPW	in-frame	+					
+HAEM-MBL-4_1350		IGHV3-11*01 F		100				IGHJ4*02 F								5			CAREGYW	in-frame	+					
+HAEM-MBL-4_1400		IGHV3-73*02 F		98.3				IGHJ4*02 F								5			CSTYDYW	in-frame	+					
+HAEM-MBL-5_273		IGHV4-39*01 F		100				IGHJ5*01 F				IGHD6-6*01 F	3			5			CALAHFW	in-frame	+					
+HAEM-MBL-5_492		IGHV3-74*01 F		100				IGHJ4*02 F				IGHD6-25*01 F	1			5			CARGGYW	in-frame	+					
+HAEM-MBL-5_507		IGHV3-73*02 F		100				IGHJ6*02 F				IGHD1-26*01 F	1			5			CTGADVW	in-frame	+					
+HAEM-MBL-5_523		IGHV3-23*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CAMGVYW	in-frame	+					
+HAEM-MBL-5_591		IGHV3-21*01 F		100				IGHJ5*02 F				IGHD6-25*01 F	1			5			CARVGSW	in-frame	+					
+HAEM-MBL-5_595		IGHV3-72*01 F		100				IGHJ1*01 F				IGHD3-16*01 F	2			5			CASGLYW	in-frame	+					
+HAEM-MBL-5_711		IGHV3-7*05 F		100				IGHJ4*02 F				IGHD1-1*01 F	1			5			CAGNGYW	in-frame	+					
+HAEM-MBL-5_791		IGHV3-15*01 F		100				IGHJ4*02 F								5			CTTVYYW	in-frame	+					
+HAEM-MBL-5_1067		IGHV3-30*03 F		99.65				IGHJ4*02 F								5			CTLFDYW	in-frame	+					
+HAEM-MBL-5_3986		IGHV1-46*01 F		100				IGHJ4*02 F								5			CARLDYW	in-frame	+					
+HAEM-MBL-9_91		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD3-16*01 F	2			5			CTTYGYW	in-frame	+					
+HAEM-MBL-9_730		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD3-10*01 F	3			5			CTTDKSW	in-frame	+					
+HAEM-MBL-9_1024		IGHV3-33*01 F		100				IGHJ4*02 F								5			CARASYW	in-frame	+					
+HAEM-mcMBL-13_205		IGHV3-48*03 F		95.83				IGHJ4*02 F				IGHD2-21*01 F	1			5			CARVFGW	in-frame	+					
+HAEM-mcMBL-13_228		IGHV5-10-1*03 F		96.18				IGHJ4*02 F								5			CARHDYW	in-frame	+					
+HAEM-mcMBL-14_10		IGHV3-74*01 F		96.88				IGHJ1*01 F				IGHD7-27*01 F	2			5			CARERVW	in-frame	+					
+HAEM-mcMBL-19_48		IGHV1-3*01 F		98.26				IGHJ5*02 F				IGHD3-16*02 F	1			5			CKSWTQW	in-frame	+					
+HAEM-mcMBL-19_172		IGHV1-69*02 F		100				IGHJ4*02 F				IGHD2-15*01 F	3			5			CARDSQW	in-frame	+					
+HAEM-mcMBL-22_463		IGHV1-69*01 F		100				IGHJ6*02 F								5			CAGPDVW	in-frame	+					
+HAEM-meB-1_479		IGHV4-61*02 F		98.63				IGHJ4*02 F				IGHD7-27*01 F	2			5			CAREGVW	in-frame	+					
+HAEM-meB-1_929		IGHV3-15*01 F		96.26				IGHJ5*02 F				IGHD6-6*01 F	3			5			CTTFITW	in-frame	+					
+HAEM-meB-1_1331		IGHV3-7*01 F		93.4				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CARAGYW	in-frame	+					
+HAEM-meB-1_1512		IGHV3-74*01 F		92.01				IGHJ4*02 F								5			CADFDYW	in-frame	+					
+HAEM-meB-1_2264		IGHV3-73*02 F		97.62				IGHJ4*02 F				IGHD3-16*01 F	2			5			CAHDYNW	in-frame	+					
+HAEM-meB-1_4465		IGHV1-8*01 F		97.57				IGHJ4*02 F								5			CTRGDYW	in-frame	+					
+HAEM-meB-1_4539		IGHV3-15*07 F		96.6				IGHJ5*01 F								5			CTTIASW	in-frame	+					
+HAEM-meB-1_4782		IGHV3-11*01 F		96.53				IGHJ5*02 F								5			CARDVRW	in-frame	+					
+HAEM-meB-1_6387		IGHV3-73*02 F		91.84				IGHJ1*01 F				IGHD3-16*02 F	3			5			CLIGPNW	in-frame	+					
+HAEM-meB-1_6623		IGHV3-7*01 F		93.75				IGHJ4*02 F				IGHD6-19*01 F	1			5			CASNGRW	in-frame	+					
+HAEM-meB-1_9379		IGHV1-8*01 F		96.18				IGHJ4*02 F				IGHD3-10*01 F	1			5			CARGLNW	in-frame	+					
+HAEM-meB-1_10256		IGHV3-74*01 F		92.36				IGHJ4*02 F				IGHD6-6*01 F	2			5			CGARDFW	in-frame	+					
+HAEM-meB-1_14098		IGHV3-11*01 F		93.4				IGHJ4*02 F				IGHD7-27*01 F	3			5			CAREGDW	in-frame	+					
+HAEM-meB-1_14213		IGHV1-69*01 F		92.36				IGHJ5*02 F				IGHD1-14*01 ORF	1			5			CARGSRW	in-frame	+					
+HAEM-meB-1_14683		IGHV1-69-2*01 F		92.71				IGHJ4*02 F								5			CANVDYW	in-frame	+					
+HAEM-meB-1_15291		IGHV6-1*01 F		94.61				IGHJ5*02 F				IGHD6-13*01 F	1			5			CEGSWTW	in-frame	+					
+HAEM-meB-2_476		IGHV1-8*01 F		93.06				IGHJ5*02 F								5			CSRGDHW	in-frame	+					
+HAEM-meB-2_1019		IGHV1-46*01 F		86.81				IGHJ4*02 F				IGHD5-12*01 F	3			5			CAREDLW	in-frame	+					
+HAEM-meB-2_1859		IGHV4-39*01 F		98.63				IGHJ6*02 F				IGHD6-19*01 F	3			5			CARGLIW	in-frame	+					
+HAEM-meB-2_3129		IGHV3-15*07 F		86.39				IGHJ4*02 F				IGHD5-24*01 ORF	1			5			CTIDKIW	in-frame	+					
+HAEM-meB-2_4162		IGHV4-34*02 F		91.23				IGHJ4*02 F				IGHD2-21*01 F	2			5			CADSDSW	in-frame	+					
+HAEM-meB-2_8745		IGHV1-18*01 F		95.49				IGHJ5*02 F				IGHD4-17*01 F	1			5			CARGGLW	in-frame	+					
+HAEM-meB-2_9800		IGHV4-61*01 F		95.88				IGHJ5*01 F				IGHD6-13*01 F	1			5			CSSAGYW	in-frame	+					
+HAEM-meB-2_9872		IGHV4-31*03 F		95.88				IGHJ4*02 F				IGHD6-13*01 F	1			5			CTPWGYW	in-frame	+					
+HAEM-meB-3_2706		IGHV3-7*03 F		91.67				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CMNLLVW	in-frame	+					
+HAEM-meB-3_3884		IGHV3-15*01 F		94.56				IGHJ4*02 F				IGHD6-19*01 F	1			5			CGREGYW	in-frame	+					
+HAEM-meB-3_4692		IGHV3-7*03 F		94.1				IGHJ6*02 F				IGHD4-17*01 F	3			5			CANTVIW	in-frame	+					
+HAEM-meB-4_371		IGHV3-48*02 F		94.1				IGHJ3*02 F				IGHD5-12*01 F	2			5			CARRYIW	in-frame	+					
+HAEM-meB-4_415		IGHV3-66*01 F		91.58				IGHJ5*02 F				IGHD4-17*01 F	3			5			CRTRTVW	in-frame	+					
+HAEM-naB-1_817		IGHV4-34*01 F		100				IGHJ4*02 F								5			CARGGYW	in-frame	+					
+HAEM-naB-1_1100		IGHV3-11*01 F		98.61				IGHJ4*02 F				IGHD4-17*01 F	3			5			CARTGNW	in-frame	+					
+HAEM-naB-1_2071		IGHV3-73*02 F		96.6				IGHJ4*02 F				IGHD4-11*01 ORF	2			5			CFDGSYW	in-frame	+					
+HAEM-naB-1_2382		IGHV3-48*02 F		100				IGHJ1*01 F								5			CARVHYW	in-frame	+					
+HAEM-naB-1_3076		IGHV4-39*01 F		100				IGHJ4*02 F				IGHD5-18*01 F	1			5			CAIPKVW	in-frame	+					
+HAEM-naB-1_3517		IGHV4-61*02 F		97.94				IGHJ4*02 F				IGHD5-24*01 ORF	1			5			CASAKNW	in-frame	+					
+HAEM-naB-1_4670		IGHV5-51*01 F		100				IGHJ4*02 F				IGHD4-11*01 ORF	2			5			CARYNYW	in-frame	+					
+HAEM-naB-1_5578		IGHV1-69*01 F		100				IGHJ4*02 F				IGHD4-17*01 F	3			5			CARLVDW	in-frame	+					
+HAEM-naB-1_7658		IGHV3-72*01 F		100				IGHJ4*02 F				IGHD1-1*01 F	1			5			CARDGDW	in-frame	+					
+HAEM-naB-1_8130		IGHV1-69*01 F		100				IGHJ5*01 F								5			CARARSW	in-frame	+					
+HAEM-naB-1_9217		IGHV3-15*07 F		100				IGHJ4*02 F								5			CTTHDYW	in-frame	+					
+HAEM-naB-1_10096		IGHV3-73*02 F		100				IGHJ5*02 F				IGHD2-2*01 F	3			5			CTSFTMW	in-frame	+					
+HAEM-naB-1_11224		IGHV4-39*01 F		96.91				IGHJ4*02 F				IGHD1-1*01 F	3			5			CGDRDYW	in-frame	+					
+HAEM-naB-2_495		IGHV1-2*02 F		94.1				IGHJ4*02 F								5			CSREDYW	in-frame	+					
+HAEM-naB-2_717		IGHV4-34*01 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CARAGNW	in-frame	+					
+HAEM-naB-2_1228		IGHV4-34*01 F		100				IGHJ4*02 F				IGHD4-23*01 ORF	3			5			CADVVYW	in-frame	+					
+HAEM-naB-2_1239		IGHV4-31*03 F		99.66				IGHJ4*02 F								5			CAREDSW	in-frame	+					
+HAEM-naB-2_1284		IGHV3-33*01 F		100				IGHJ4*02 F								5			CAREGYW	in-frame	+					
+HAEM-naB-2_2189		IGHV4-4*02 F		100				IGHJ1*01 F				IGHD2-2*01 F	3			5			CARDKLW	in-frame	+					
+HAEM-naB-2_2786		IGHV3-48*01 F		100				IGHJ4*02 F				IGHD3-16*02 F	2			5			CSFIDYW	in-frame	+					
+HAEM-naB-2_3573		IGHV4-31*03 F		100				IGHJ1*01 F				IGHD2-21*01 F	2			5			CAGEWNW	in-frame	+					
+HAEM-naB-2_5272		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	1			5			CTTGGEW	in-frame	+					
+HAEM-naB-2_5288		IGHV3-15*07 F		100				IGHJ4*02 F				IGHD3-10*01 F	3			5			CTTVVSW	in-frame	+					
+HAEM-naB-2_6115		IGHV3-73*01 F		98.3				IGHJ4*02 F				IGHD1-26*01 F	3			5			CTNGDYW	in-frame	+					
+HAEM-naB-2_6946		IGHV3-53*01 F		100				IGHJ6*02 F				IGHD6-25*01 F	2			5			CARVRAW	in-frame	+					
+HAEM-naB-2_7076		IGHV3-23*01 F		100				IGHJ4*02 F				IGHD3-10*01 F	1			5			CAKVKNW	in-frame	+					
+HAEM-naB-2_8651		IGHV4-59*01 F		100				IGHJ4*02 F				IGHD2-2*01 F	3			5			CASMDYW	in-frame	+					
+HAEM-naB-2_8978		IGHV3-9*01 F		100				IGHJ4*02 F				IGHD6-13*01 F	2			5			CAKEDGW	in-frame	+					
+HAEM-naB-2_10326		IGHV3-66*01 F		100				IGHJ5*02 F				IGHD6-6*01 F	1			5			CARVNTW	in-frame	+					
+HAEM-naB-2_11639		IGHV3-48*01 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CATRGYW	in-frame	+					
+HAEM-naB-3_455		IGHV4-61*01 F		100				IGHJ4*02 F				IGHD3-10*01 F	3			5			CGGFDYW	in-frame	+					
+HAEM-naB-3_768		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CTTGDHW	in-frame	+					
+HAEM-naB-3_2637		IGHV3-73*02 F		100				IGHJ4*02 F								5			CTSPSYW	in-frame	+					
+HAEM-naB-3_3410		IGHV3-30*02 F		100				IGHJ4*02 F								5			CAKDLYW	in-frame	+					
+HAEM-naB-3_3812		IGHV3-33*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CAYQGSW	in-frame	+					
+HAEM-naB-3_4091		IGHV3-15*01 F		95.24				IGHJ4*02 F				IGHD4-17*01 F	1			5			CTLRDYW	in-frame	+					
+HAEM-naB-3_4094		IGHV3-15*01 F		100				IGHJ6*03 F								5			CTSLDVW	in-frame	+					
+HAEM-naB-3_4679		IGHV3-30-3*01 F		100				IGHJ4*02 F								5			CARVGYW	in-frame	+					
+HAEM-naB-3_6001		IGHV3-74*01 F		97.19				IGHJ5*02 F								5			CARYDRW	in-frame	+					
+HAEM-naB-3_7637		IGHV4-34*01 F		100				IGHJ5*02 F				IGHD6-25*01 F	2			5			CARGATW	in-frame	+					
+HAEM-naB-3_8542		IGHV3-49*04 F		100				IGHJ4*02 F				IGHD3-10*01 F	1			5			CTEFNYW	in-frame	+					
+HAEM-naB-3_8752		IGHV4-4*02 F		100				IGHJ5*02 F				IGHD1-26*01 F	3			5			CASGILW	in-frame	+					
+HAEM-naB-3_11080		IGHV3-11*06 F		100				IGHJ1*01 F				IGHD4-23*01 ORF	2			5			CAGGTHW	in-frame	+					
+HAEM-naB-3_11780		IGHV1-69*01 F		100				IGHJ5*02 F				IGHD5-12*01 F	3			5			CARDDGW	in-frame	+					
+HAEM-naB-3_12918		IGHV3-30-3*01 F		100				IGHJ4*02 F				IGHD3-10*01 F	3			5			CARSSIW	in-frame	+					
+HAEM-naB-3_15437		IGHV3-53*01 F		96.49				IGHJ4*02 F				IGHD2-8*01 F	2			5			CIGNHHW	in-frame	+					
+HAEM-naB-3_21293		IGHV3-30-3*01 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CASGPYW	in-frame	+					
+HAEM-naB-4_640		IGHV1-69*01 F		100				IGHJ6*02 F								5			CAREDVW	in-frame	+					
+HAEM-naB-5_813		IGHV4-34*01 F		100				IGHJ1*01 F				IGHD3-16*02 F	2			5			CARGRYW	in-frame	+					
+HAEM-naB-5_1584		IGHV3-15*01 F		100				IGHJ4*02 F								5			CTTDYYW	in-frame	+					
+HAEM-naB-5_1756		IGHV4-4*02 F		100				IGHJ4*02 F				IGHD7-27*01 F	2			5			CASLANW	in-frame	+					
+HAEM-naB-5_2990		IGHV3-48*03 F		100				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CATRTNW	in-frame	+					
+HAEM-naB-5_3962		IGHV3-64*01 F		100				IGHJ4*02 F				IGHD1-7*01 F	1			5			CASGPNW	in-frame	+					
+HAEM-naB-5_4608		IGHV1-58*01 F		98.96				IGHJ4*02 F								5			CAADRYW	in-frame	+					
+HAEM-naB-5_6573		IGHV3-30*03 F		100				IGHJ4*02 F				IGHD3-22*01 F	2			5			CVSGGSW	in-frame	+					
+HAEM-naB-6_820		IGHV2-5*02 F		100				IGHJ4*02 F				IGHD5-18*01 F	2			5			CAHWVYW	in-frame	+					
+HAEM-naB-6_2025		IGHV3-66*01 F		100				IGHJ6*02 F				IGHD1-1*01 F	2			5			CEGGRFW	in-frame	+					
+HAEM-naB-6_3288		IGHV1-69*02 F		100				IGHJ4*02 F				IGHD7-27*01 F	1			5			CARDGEW	in-frame	+					
+HC-MBL-10_144		IGHV3-74*01 F		92.01				IGHJ4*01 F				IGHD1-1*01 F	2			5			CTQLGIW	in-frame	+					
+HC-MBL-10_559		IGHV3-66*02 F		94.39				IGHJ4*02 F				IGHD2-2*02 F	1			5			CVQYGRW	in-frame	+					
+HC-MBL-10_761		IGHV3-48*01 F		100				IGHJ4*02 F								5			CAREDYW	in-frame	+					
+HC-MBL-10_957		IGHV3-15*01 F		94.22				IGHJ4*02 F								5			CSTRDYW	in-frame	+					
+HC-MBL-10_1122		IGHV3-74*01 F		97.57				IGHJ2*01 F				IGHD2-21*01 F	2			5			CASSYLW	in-frame	+					
+HC-MBL-10_1478		IGHV4-61*02 F		98.63				IGHJ4*02 F								5			CARDFTW	in-frame	+					
+HC-MBL-10_2254		IGHV1-18*04 F		100				IGHJ4*02 F								5			CARVNYW	in-frame	+					
+HC-MBL-13_1967		IGHV1-18*01 F		100				IGHJ6*02 F								5			CARGDVW	in-frame	+					
+HC-MBL-13_2071		IGHV3-7*01 F		98.96				IGHJ4*02 F				IGHD5-24*01 ORF	1			5			CARDTVW	in-frame	+					
+HC-MBL-13_2516		IGHV1-69*01 F		96.18				IGHJ4*02 F				IGHD1-14*01 ORF	1			5			CALTDYW	in-frame	+					
+LC-MBL-10_3		IGHV3-33*01 F		96.88				IGHJ4*02 F								5			CTTFDYW	in-frame	+					
+LC-MBL-10_69		IGHV3-74*01 F		94.79				IGHJ4*02 F								5			CVRFDCW	in-frame	+					
+LC-MBL-10_106		IGHV3-53*01 F		100				IGHJ4*02 F				IGHD3-16*02 F	2			5			CARGHRW	in-frame	+					
+LC-MBL-10_116		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD3-10*01 F	3			5			CTTLTYW	in-frame	+					
+LC-MBL-10_259		IGHV3-33*06 F		98.96				IGHJ4*02 F								5			CANFEYW	in-frame	+					
+LC-MBL-10_335		IGHV3-30*02 F		96.18				IGHJ4*02 F								5			CTNFDYW	in-frame	+					
+LC-MBL-10_1190		IGHV3-7*01 F		97.57				IGHJ4*02 F				IGHD1-1*01 F	1			5			CTNFDYW	in-frame	+					
+LC-MBL-12_266		IGHV3-53*01 F		100				IGHJ4*02 F				IGHD5-12*01 F	1			5			CATIGYW	in-frame	+					
+LC-MBL-14_149		IGHV3-48*02 F		99.65				IGHJ4*02 F								5			CARDAYW	in-frame	+					
+LC-MBL-15_312		IGHV3-7*01 F		98.96				IGHJ4*02 F								5			CARDEYW	in-frame	+					
+LC-MBL-15_454		IGHV3-23*01 F		96.18				IGHJ4*02 F								5			CVILGDW	in-frame	+					
+LC-MBL-4_1021		IGHV3-11*06 F		100				IGHJ4*02 F				IGHD4-23*01 ORF	2			5			CASGGYW	in-frame	+					
+LC-MBL-4_1114		IGHV3-15*01 F		100				IGHJ4*02 F				IGHD7-27*01 F	3			5			CTTWGYW	in-frame	+					
+LC-MBL-4_1447		IGHV2-5*02 F		98.97				IGHJ4*02 F				IGHD1-1*01 F	1			5			CAHEGKW	in-frame	+					
+Oxford-arc490_2		IGHV4-34*01 F		98.25				IGHJ4*02 F								5			CARNGYW	in-frame	+					
+Oxford-arc490_22		IGHV3-48*03 F		91.67				IGHJ5*02 F				IGHD4-23*01 ORF	3			5			CTTGGGW	in-frame	+					
+Oxford-arc490_540		IGHV3-48*03 F		96.53				IGHJ4*02 F				IGHD1-14*01 ORF	3			5			CHHPEFW	in-frame	+					
+Z23-3848A_332		IGHV3-7*01 F		97.92				IGHJ4*02 F				IGHD4-11*01 ORF	2			5			CARSTAW	in-frame	+					
+Z23-3848A_745		IGHV3-11*01 F		100				IGHJ4*02 F				IGHD4-17*01 F	1			5			CALRVYW	in-frame	+					
+Z23-7037A_263		IGHV3-66*01 F		100				IGHJ1*01 F				IGHD5-18*01 F	2			5			CASLRYW	in-frame	+					
