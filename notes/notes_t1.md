@@ -11,6 +11,12 @@ It works in **two phases**:
 After phase 1 it **never compares sequences again**. Phase 2 only looks things
 up in the list.
 
+**Reading order.** This file explains how the algorithm works; read it first.
+Then read `teiresias_python.md`, which explains how to run the Python port in
+`teiresias1_python/`, what it changes compared with the Perl, and which Perl
+bugs it keeps. Line numbers in this file refer to the Perl scripts in
+`teiresias1/`.
+
 ---
 
 ## Phase 1: build the list of links (done once)
@@ -27,7 +33,8 @@ Two sequences become a linked pair only if all of these hold:
 - they share a pattern **at the same position** in the CDR3,
 - their CDR3 has **the same length**,
 - their V genes are in **the same phylogenetic group** (IGHV1/5/7, IGHV2/4/6 or
-  IGHV3; this check is skipped for TR or with `--ignorephylo`).
+  IGHV3; this check is skipped for TR or with `--ignorephylo`). See
+  "The V-group check and `--receptor`" below.
 
 The result is a list like this (a higher score means more similar):
 
@@ -45,6 +52,106 @@ appear in the list at all.
 **What "match" means here:** two sequences match when they share a pattern at
 the same position of the CDR3. It does not mean "similar overall", as in
 teiresias2.
+
+### Patterns, identity and similarity
+
+**How a pattern is written.** TEIRESIAS (step 2) writes patterns like these:
+
+```
+ARGPNISGGIAALI[KRH]GFRAGDWYFDL
+RGP.ISGGIAALIKGFRAGDWYFDL
+```
+
+| Symbol | Meaning |
+|---|---|
+| a capital letter | exactly that amino acid (a **fixed** position) |
+| `[KRH]` | any one of these amino acids (a **class** position) |
+| `.` | any amino acid |
+
+The classes come from `teiresias1/imgt11.aaequiv`: `AVLI`, `CM`, `ST`, `KRH`,
+`DE`, `NQ`. The amino acids F, G, P, W and Y are in no class, so they only
+match themselves. TEIRESIAS runs with fixed settings (lines 72 to 76 of
+`subsetter.pl`); one of them is that a pattern must occur in at least two
+sequences.
+
+**Identity and similarity (`--ide`, `--sim`).** These are **not** the usual
+percent identity between two sequences. They are measured on the **shared
+pattern**, relative to the length of the CDR3 (the junction minus one amino
+acid at each end):
+
+```
+identity   = fixed positions of the pattern           / CDR3 length
+similarity = (fixed + class) positions of the pattern / CDR3 length
+```
+
+A `.` counts for neither.
+
+Example: the pattern `ARGPNISGGIAALI[KRH]GFRAGDWYFDL` in a CDR3 of length 26:
+
+```
+fixed positions:   25   → identity   = 25 / 26 =  96.15 %
+class positions:    1
+fixed + class:     26   → similarity = 26 / 26 = 100.00 %
+```
+
+This is sequence 6099 in the Perl test output
+(`teiresias1/test.fasta.e.vq.table.ss.table`), which has R where the other
+sequences have K, so that position is a class position, not a fixed one.
+
+So `--ide 0.50 --sim 0.70` means: keep a pattern only if its fixed positions
+cover at least half of the CDR3, and its fixed and class positions together
+cover at least 70 %. Step 3 first checks the pattern on its own (relative to
+its own length), then each sequence that contains it (relative to that
+sequence's CDR3 length); step 4 checks the pairs again.
+
+The same two numbers make the **composite score** of the output table: 6 digits
+for identity and 6 for similarity, with 100 % written as `999999`. The example
+above becomes `961538999999`.
+
+### The V-group check and `--receptor`
+
+The `--receptor` option does **one thing only**: it turns this V-group check on
+or off.
+
+The IGHV genes fall into three groups of related genes (called *clans* in the
+literature). They are listed in the file `teiresias1/subsetter.phyloequivs`:
+
+```
+group 1:   IGHV1   IGHV5   IGHV7
+group 2:   IGHV2   IGHV4   IGHV6
+group 3:   IGHV3
+```
+
+| Option | V-group check | Meaning |
+|---|---|---|
+| `--receptor IG` | **on** | two sequences can be linked only if their V genes are in the same group, however similar their CDR3 is |
+| `--receptor TR` | off | T-cell receptors have no IGHV genes, so these groups do not apply |
+| `--ignorephylo` | off | turns the check off even with `IG` |
+
+Example: three sequences with **exactly the same** CDR3 but different V genes:
+
+```
+seq1   IGHV1-69   ARAGNRGGDYDFWSGYYPNYYYYGMDV
+seq2   IGHV5-51   ARAGNRGGDYDFWSGYYPNYYYYGMDV
+seq3   IGHV3-23   ARAGNRGGDYDFWSGYYPNYYYYGMDV
+```
+
+| Pair | V groups | With `IG` | With `TR` or `--ignorephylo` |
+|---|---|---|---|
+| seq1 – seq2 | 1 and 5, same group | linked | linked |
+| seq1 – seq3 | 1 and 3, different groups | **not linked** | linked |
+| seq2 – seq3 | 5 and 3, different groups | **not linked** | linked |
+
+The idea is that two sequences with the same CDR3 but from distant V genes
+probably do not belong to the same stereotyped subset. So with `IG` the tool is
+stricter.
+
+In the code, lines 106 and 107 of `teiresias1/subsetter.pl`: if the receptor is
+`TR` or `--ignorephylo` is given, the name of the group file is emptied and
+`subsetter--pairs.pl` skips the check. The code only tests whether the value is
+`TR`, so any other value behaves like `IG`. The Python port does the same.
+
+For CLL heavy-chain (IGH) data, use `IG`.
 
 ---
 
@@ -137,15 +244,16 @@ When the whole list has been read, the groups above form **level 0**:
 L0:   [A B C]   [D E]
 ```
 
-Then each level-0 group becomes a single unit, and groups that have a note
-between them (case 3) join together. Because of the note left by C–D:
+Then each level-0 group becomes a single unit, and two L0 groups that have a
+note between them (case 3) form an L1 group. Because of the note left by C–D:
 
 ```
 L1:   [ [A B C] + [D E] ]
 ```
 
 So at level 0 a link between two groups is only written down; the groups are
-joined one level higher.
+joined one level higher. Because of a bug, an L1 group is always exactly
+**two** L0 groups (see "How strict each level is" below).
 
 The tool keeps going up a level while new groups are still being formed, and
 stops when there is nothing left to join. It never forces everything into one
@@ -158,25 +266,36 @@ is the most detailed; each higher level is coarser.
 
 ### How strict each level is
 
-The rule gets looser as you go up:
+The rule gets looser as you go up. The table shows what the code actually
+**does**; at L1 that is not what it was meant to do (see "The L1 bug" below).
 
-| Level | The units are | To join a group, a unit needs a link to ... |
+| Level | The units are | What makes a group |
 |---|---|---|
-| L0 | sequences | **every** sequence of the group |
-| L1 | L0 groups | **every** L0 group of the group |
-| L2 and up | groups of the level below | **one** member of the group is enough |
+| L0 | sequences | a unit joins only if it is linked to **every** sequence of the group |
+| L1 | L0 groups | always **exactly two** L0 groups that touch |
+| L2 and up | groups of the level below | **one** link to any member is enough |
 
 So:
 
 - **At L0** only sequences that are all linked to each other are together.
   This is where the groups are separated best.
-- **At L1** it is enough that two L0 groups **touch**: at least one sequence of
-  one group is linked to at least one sequence of the other. The sequences of
-  an L1 group do not all need to be linked to each other.
+- **At L1** each group is a pair of L0 groups that **touch**: at least one
+  sequence of one is linked to at least one sequence of the other. The
+  sequences of an L1 group are not all linked to each other.
 - **From L2 up** a single link is enough, so the groups become broad families.
 
-The "every member" check is applied only when the level is 0 or 1 (lines 124
-and 186 of `subsetter--clustering.pl`).
+**The L1 bug.** The "every member" check is meant to run at L0 and L1
+(`if ($level <= 1)`, lines 124 and 186). It looks up links in a table that is
+filled once, while the list is read, with **sequence names** as keys (line 65),
+and is never rebuilt for the next level. At L1 the units are **group numbers**,
+so the lookup (lines 130 and 192) never finds anything, unless a sequence ID
+happens to be a plain number. The check therefore fails every time: whenever
+an L0 group asks to join an L1 group it is refused, and a new L1 group is made
+with just the two.
+
+In `Final_27.txt` all 199 L1 groups have exactly two L0 groups. This is bug 3
+in `teiresias_python.md`, section 3. The Python port keeps it on purpose, so
+that its results match the Perl.
 
 ---
 
@@ -186,11 +305,18 @@ and 186 of `subsetter--clustering.pl`).
 
 Each row of the output table is **one path** from L0 upwards. If a sequence's
 L0 group belongs to three L1 groups, the sequence is written on three rows:
-same sequence, same L0, only L1 (and above) differs. The three rows are the
-same information repeated, not three different results.
+same sequence, same L0, different L1. They are the same sequence on different
+paths, not three different results.
 
 **When counting** how many sequences a group has from this table, count
 **unique** sequence IDs, otherwise each sequence is counted once per path.
+
+**Careful with the columns above L1 on these rows.** When a group belongs to
+several groups at one level, the table follows **only the last of them** to the
+next level (bug 5 in `teiresias_python.md`, section 3). So on the other rows,
+the L2 and higher columns are copied from the last path and may be wrong. In
+the example below all three L1 groups really do go up to the same L2 group, so
+there it makes no difference.
 
 ### An L0 group that is in three L1 groups
 
@@ -217,7 +343,8 @@ All of them share the piece `YDFWSGY…YYGMDV` of the CDR3.
 The other L0 groups (0005, 0279, 0260) are **separate groups**, with their own
 sequences. They are **not** inside 0274; they meet 0274 only at L1.
 
-Each L1 group here is **exactly** two L0 groups and nothing else:
+Each L1 group here is **exactly** two L0 groups and nothing else, as every L1
+group is (the L1 bug):
 
 ```
 L0    0274 = {DE-02-3594, ES-01-0512}
@@ -232,11 +359,14 @@ Inside 0005 all four sequences are linked to each other (L0 rule). Inside 0124
 the six sequences are **not** all linked to each other: it is enough that 0274
 and 0005 touch (L1 rule).
 
-0274 ends up in three L1 groups by case 2, one level up: 0274 is linked to
-0005, 0279 and 0260, but those three are not linked to each other. So each time
-one of them asks to join, it is not linked to every member, and a new separate
-L1 group is made. The same thing happens at L0: DE-03-9900 is in both 0279 and
-0260.
+0274 ends up in three L1 groups **because of the L1 bug**. 0274 touches 0005,
+0279 and 0260. Each time one of them asks to join the L1 group that 0274 is
+already in, the check fails, so a new pair is made. This would happen even if
+0005, 0279 and 0260 were linked to each other.
+
+At L0, where the check works, the same picture has a real cause: DE-03-9900 is
+in both 0279 and 0260 because at least one link between the members of those
+two groups is missing (case 2).
 
 **To find the other L0 groups of an L1 group** in your own table: filter the
 `L1` column for that L1 group (for example `CLUSTER-1-0048`) and look at the
@@ -253,9 +383,10 @@ L1    0125 = 0004 + 0184
 
 In another run (a Perl run, not in this folder) the same four sequences formed
 `CLUSTER-0-0000`, which belonged to **three** L1 groups (0048, 0049, 0050), so
-each of them was written on three rows. How many paths a group has depends on
-the run: on false links from nrgrep in the Perl, and on the order of tied
-links.
+each of them was written on three rows. Because of the L1 bug, an L0 group
+gets one L1 group for each touching pair that is formed. Which pairs are formed
+depends on the run: on the order of tied links, and in the Perl also on false
+links from nrgrep.
 
 ### A suspicious L0 link (from the Perl run)
 
@@ -356,8 +487,9 @@ the output files can differ slightly between two runs on the same input. On
 3,000 CLL sequences, five runs of the same Perl gave three different final
 tables.
 
-The order is left unsorted in two kinds of places in
-`subsetter--clustering.pl`:
+Ten loops in `subsetter--clustering.pl` go through a list without sorting it
+(see `teiresias_python.md`, section 2.3). These four decide which link or group
+comes first:
 
 - lines 102 and 105 decide **which tied link is read first**;
 - lines 126 and 188 decide **which group is tried first**, when a sequence
@@ -375,13 +507,14 @@ All in `teiresias1/subsetter--clustering.pl`:
 
 | What | Line |
 |---|---|
+| links stored with sequence names as keys, once (used by the "every member" check) | 65 |
 | sort the links from the highest score | 99 |
 | read tied links, without sorting | 102 and 105 |
 | case 1: neither sequence has a group, so a new group | 109 |
 | case 2: one has a group, try to join it | 122 and 184 |
 | "every member" check only at L0 and L1 (`if ($level <= 1)`) | 124 and 186 |
 | which group is tried first, without sorting | 126 and 188 |
-| check "is the candidate linked to every member?" | 131 and 193 |
+| check "is the candidate linked to every member?" (always fails at L1, the L1 bug) | 130 and 192 |
 | case 2: could not join, so a new separate group | 146 and 208 |
 | case 3: both have groups, so only a note | 246 |
 | print only groups with more than one member | 279 |
