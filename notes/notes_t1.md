@@ -1,6 +1,6 @@
 # Notes: how teiresias1 works
 
-teiresias1 is the Perl tool (ARResT/Subsetter) in the folder `teiresias1/`. It
+teiresias1 is the Perl tool (ARResT/Subsetter) in the folder `legacy/`. It
 groups sequences whose CDR3 regions share a pattern.
 
 It works in **two phases**:
@@ -15,7 +15,7 @@ up in the list.
 Then read `teiresias_python.md`, which explains how to run the Python port in
 `teiresias1_python/`, what it changes compared with the Perl, and which Perl
 bugs it keeps. Line numbers in this file refer to the Perl scripts in
-`teiresias1/`.
+`legacy/`.
 
 ---
 
@@ -68,7 +68,7 @@ RGP.ISGGIAALIKGFRAGDWYFDL
 | `[KRH]` | any one of these amino acids (a **class** position) |
 | `.` | any amino acid |
 
-The classes come from `teiresias1/imgt11.aaequiv`: `AVLI`, `CM`, `ST`, `KRH`,
+The classes come from `legacy/imgt11.aaequiv`: `AVLI`, `CM`, `ST`, `KRH`,
 `DE`, `NQ`. The amino acids F, G, P, W and Y are in no class, so they only
 match themselves. TEIRESIAS runs with fixed settings (lines 72 to 76 of
 `subsetter.pl`); one of them is that a pattern must occur in at least two
@@ -95,7 +95,7 @@ fixed + class:     26   → similarity = 26 / 26 = 100.00 %
 ```
 
 This is sequence 6099 in the Perl test output
-(`teiresias1/test.fasta.e.vq.table.ss.table`), which has R where the other
+(`legacy/test.fasta.e.vq.table.ss.table`), which has R where the other
 sequences have K, so that position is a class position, not a fixed one.
 
 So `--ide 0.50 --sim 0.70` means: keep a pattern only if its fixed positions
@@ -114,7 +114,7 @@ The `--receptor` option does **one thing only**: it turns this V-group check on
 or off.
 
 The IGHV genes fall into three groups of related genes (called *clans* in the
-literature). They are listed in the file `teiresias1/subsetter.phyloequivs`:
+literature). They are listed in the file `legacy/subsetter.phyloequivs`:
 
 ```
 group 1:   IGHV1   IGHV5   IGHV7
@@ -146,7 +146,7 @@ The idea is that two sequences with the same CDR3 but from distant V genes
 probably do not belong to the same stereotyped subset. So with `IG` the tool is
 stricter.
 
-In the code, lines 106 and 107 of `teiresias1/subsetter.pl`: if the receptor is
+In the code, lines 106 and 107 of `legacy/subsetter.pl`: if the receptor is
 `TR` or `--ignorephylo` is given, the name of the group file is emptied and
 `subsetter--pairs.pl` skips the check. The code only tests whether the value is
 `TR`, so any other value behaves like `IG`. The Python port does the same.
@@ -503,7 +503,7 @@ table is one of the tables the Perl could have produced.
 
 ## Where it happens in the code
 
-All in `teiresias1/subsetter--clustering.pl`:
+All in `legacy/subsetter--clustering.pl`:
 
 | What | Line |
 |---|---|
