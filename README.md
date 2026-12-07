@@ -1,7 +1,29 @@
 # teiresias1_python
 
-The ARResT/Subsetter tool (folder `teiresias1/`) rewritten in Python.
-The files of the original folder are unchanged.
+The ARResT/Subsetter tool rewritten in Python. The original Perl tool is kept
+unchanged in `legacy/`.
+
+## What it does
+
+In one sentence: it groups sequences whose CDR3 regions share the same piece
+at the same position, in order to find **stereotyped subsets**.
+
+1. **It keeps only the CDR3** of each sequence from the IMGT/V-QUEST table.
+2. **It finds patterns**: pieces that occur in at least two CDR3s. This is
+   done by the TEIRESIAS algorithm, which gives the tool its name.
+3. **It links two sequences** when they share a pattern at the same position,
+   have the same CDR3 length and, with `--receptor IG`, V genes from the same
+   group. The pattern must also cover enough of the CDR3, as set by `--ide`
+   and `--sim`.
+4. **It builds clusters from the links.** At level L0 only sequences that are
+   all linked to each other are together. Levels L1, L2, ... join clusters
+   that touch, into broader and broader families.
+
+The result is a table with one column per level. **L0 is the subsets**; the
+higher levels show which subsets resemble each other.
+
+For the full explanation with examples, see `notes/notes_t1.md`. For how the
+port was checked against the Perl and what differs, see `teiresias_python.md`.
 
 ## How to run
 
@@ -29,7 +51,7 @@ with the same names.
 
 ## Which file corresponds to which
 
-| Perl (`teiresias1/`) | Python (here) | Step |
+| Perl (`legacy/`) | Python (here) | Step |
 |---|---|---|
 | `subsetter.pl` | `subsetter.py` | orchestrator, the 13 fixed parameters |
 | `subsetter--input.pl` | `subsetter_input.py` | 1. V-QUEST table → `.orig.board`, `.ign2.board`, `.ign2.dat`, `.ign2.board4nrgrep` |
